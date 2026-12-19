@@ -1,0 +1,116 @@
+{
+ "date": "2026-12-19",
+ "strategies": {
+  "trend_filter": {
+   "positions": [
+    {
+     "symbol": "BNBUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 455.45,
+     "value": 0.0,
+     "pnl": 0.0
+    },
+    {
+     "symbol": "BTCUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 47163.075,
+     "value": 0.0,
+     "pnl": 0.0
+    },
+    {
+     "symbol": "ETHUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 1567.3249999999998,
+     "value": 0.0,
+     "pnl": 0.0
+    },
+    {
+     "symbol": "SOLUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 59.875,
+     "value": 0.0,
+     "pnl": 0.0
+    }
+   ],
+   "holdings": 0.0,
+   "pnl": 0.0,
+   "fees": 0.0,
+   "trades": 0,
+   "halted": false,
+   "targets": {}
+  },
+  "tsmom_majors": {
+   "positions": [
+    {
+     "symbol": "BTCUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 47163.075,
+     "value": 0.0,
+     "pnl": 0.0
+    },
+    {
+     "symbol": "ETHUSDT",
+     "qty": 0.0,
+     "cash": 0.0,
+     "fees": 0.0,
+     "orders": 0,
+     "halted": false,
+     "halt_reason": "",
+     "price": 1567.3249999999998,
+     "value": 0.0,
+     "pnl": 0.0
+    }
+   ],
+   "holdings": 0.0,
+   "pnl": 0.0,
+   "fees": 0.0,
+   "trades": 0,
+   "halted": false,
+   "targets": {
+    "BTCUSDT": 0.0,
+    "ETHUSDT": 0.0
+   }
+  }
+ },
+ "ml_ledger": {
+  "summary": "no completed week yet",
+  "open_long": [
+   "XRPUSDT",
+   "TRXUSDT",
+   "BTCUSDT",
+   "ETHUSDT"
+  ],
+  "open_short": [
+   "WLDUSDT",
+   "NEARUSDT",
+   "EDENUSDT",
+   "STRKUSDT"
+  ],
+  "opened": "2026-12-18"
+ }
+}
