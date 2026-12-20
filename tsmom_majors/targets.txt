@@ -1,5 +1,5 @@
 # cpeed targets: written by scripts/cpeed_signal.py
 strategy tsmom_majors
-asof_ms 1797638399999
+asof_ms 1797724799999
 BTCUSDT 0.000000
 ETHUSDT 0.000000
