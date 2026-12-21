@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-22",
+ "papers": 38230,
+ "arxiv": 27138,
+ "crypto": 2779,
+ "testable": 5067,
+ "crypto_testable": 499,
+ "new_this_run": 0,
+ "new_testable": 0,
+ "families": [
+  {
+   "family": "machine_learning",
+   "papers": 4132,
+   "crypto": 430
+  },
+  {
+   "family": "sentiment_alt",
+   "papers": 2276,
+   "crypto": 354
+  },
+  {
+   "family": "factor_model",
+   "papers": 1811,
+   "crypto": 100
+  },
+  {
+   "family": "portfolio_allocation",
+   "papers": 1390,
+   "crypto": 54
+  },
+  {
+   "family": "options_vol_surface",
+   "papers": 1249,
+   "crypto": 27
+  },
+  {
+   "family": "order_book_hft",
+   "papers": 896,
+   "crypto": 103
+  },
+  {
+   "family": "reversal",
+   "papers": 598,
+   "crypto": 27
+  },
+  {
+   "family": "momentum",
+   "papers": 410,
+   "crypto": 56
+  },
+  {
+   "family": "carry_funding",
+   "papers": 356,
+   "crypto": 47
+  },
+  {
+   "family": "liquidity_size",
+   "papers": 287,
+   "crypto": 23
+  },
+  {
+   "family": "volume",
+   "papers": 248,
+   "crypto": 45
+  },
+  {
+   "family": "technical_analysis",
+   "papers": 242,
+   "crypto": 42
+  },
+  {
+   "family": "onchain",
+   "papers": 228,
+   "crypto": 154
+  },
+  {
+   "family": "pairs_statarb",
+   "papers": 224,
+   "crypto": 14
+  },
+  {
+   "family": "seasonality",
+   "papers": 172,
+   "crypto": 6
+  },
+  {
+   "family": "volatility",
+   "papers": 125,
+   "crypto": 13
+  },
+  {
+   "family": "time_series_momentum",
+   "papers": 96,
+   "crypto": 6
+  },
+  {
+   "family": "lottery_max",
+   "papers": 86,
+   "crypto": 11
+  },
+  {
+   "family": "high_52w",
+   "papers": 81,
+   "crypto": 4
+  }
+ ],
+ "years": [
+  {
+   "year": 1990,
+   "papers": 34
+  },
+  {
+   "year": 1991,
+   "papers": 32
+  },
+  {
+   "year": 1992,
+   "papers": 34
+  },
+  {
+   "year": 1993,
+   "papers": 26
+  },
+  {
+   "year": 1994,
+   "papers": 38
+  },
+  {
+   "year": 1995,
+   "papers": 55
+  },
+  {
+   "year": 1996,
+   "papers": 50
+  },
+  {
+   "year": 1997,
+   "papers": 96
+  },
+  {
+   "year": 1998,
+   "papers": 124
+  },
+  {
+   "year": 1999,
+   "papers": 142
+  },
+  {
+   "year": 2000,
+   "papers": 210
+  },
+  {
+   "year": 2001,
+   "papers": 232
+  },
+  {
+   "year": 2002,
+   "papers": 285
+  },
+  {
+   "year": 2003,
+   "papers": 284
+  },
+  {
+   "year": 2004,
+   "papers": 345
+  },
+  {
+   "year": 2005,
+   "papers": 387
+  },
+  {
+   "year": 2006,
+   "papers": 470
+  },
+  {
+   "year": 2007,
+   "papers": 513
+  },
+  {
+   "year": 2008,
+   "papers": 555
+  },
+  {
+   "year": 2009,
+   "papers": 628
+  },
+  {
+   "year": 2010,
+   "papers": 761
+  },
+  {
+   "year": 2011,
+   "papers": 803
+  },
+  {
+   "year": 2012,
+   "papers": 887
+  },
+  {
+   "year": 2013,
+   "papers": 999
+  },
+  {
+   "year": 2014,
+   "papers": 1131
+  },
+  {
+   "year": 2015,
+   "papers": 1161
+  },
+  {
+   "year": 2016,
+   "papers": 1393
+  },
+  {
+   "year": 2017,
+   "papers": 1377
+  },
+  {
+   "year": 2018,
+   "papers": 1623
+  },
+  {
+   "year": 2019,
+   "papers": 1932
+  },
+  {
+   "year": 2020,
+   "papers": 2667
+  },
+  {
+   "year": 2021,
+   "papers": 2901
+  },
+  {
+   "year": 2022,
+   "papers": 2513
+  },
+  {
+   "year": 2023,
+   "papers": 2671
+  },
+  {
+   "year": 2024,
+   "papers": 2814
+  },
+  {
+   "year": 2025,
+   "papers": 3081
+  },
+  {
+   "year": 2026,
+   "papers": 4744
+  }
+ ]
+}
