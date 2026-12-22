@@ -1,9 +1,9 @@
 {
  "meta": {
-  "versions_tried": 302,
-  "search_formulas_tried": 1384,
-  "generated_kept": 12,
-  "luck_threshold_design_sharpe": 1.6194142970791419,
+  "versions_tried": 306,
+  "search_formulas_tried": 2044,
+  "generated_kept": 14,
+  "luck_threshold_design_sharpe": 1.6138194025877122,
   "btc_sharpe": {
    "design": 1.1048206222230508,
    "holdout": 0.17516854533201112
@@ -710,6 +710,45 @@
    "rank": 19
   },
   {
+   "id": "gen_9bb1247579ad",
+   "name": "Generated alpha",
+   "family": "generated",
+   "kind": "cross-sectional",
+   "formula": "ts_rank(rank(market), 14)",
+   "paper": "cpeed alpha search (2026), found 2026-12-22 after 1643 formulas tried",
+   "paper_url": "",
+   "direction": "as published",
+   "rebalance": "weekly",
+   "coverage": 0.871,
+   "design_days": 2008,
+   "design_ic": 0.0,
+   "design_ic_t": 14.934,
+   "design_ls_sharpe": 0.1469,
+   "design_ls_ann": 0.06,
+   "design_ls_turnover": 22.6004,
+   "design_lo_sharpe": null,
+   "design_lo_ann": 0.0,
+   "design_funding_ann": 0.0383,
+   "holdout_days": 883,
+   "holdout_ic": 0.0,
+   "holdout_ic_t": 10.3657,
+   "holdout_ls_sharpe": 0.3307,
+   "holdout_ls_ann": 0.12,
+   "holdout_ls_turnover": 22.4171,
+   "holdout_lo_sharpe": null,
+   "holdout_lo_ann": 0.0,
+   "holdout_funding_ann": -0.0021,
+   "found": "2026-12-22",
+   "live_days": 0,
+   "live_ic": null,
+   "live_ls_return": null,
+   "same_bet_as": "",
+   "verdict": "Predicts, costs eat it",
+   "design_beats_luck": false,
+   "score": 0.3307,
+   "rank": 20
+  },
+  {
    "id": "gen_9a38fd344272",
    "name": "Generated alpha",
    "family": "generated",
@@ -746,7 +785,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.3187,
-   "rank": 20
+   "rank": 21
   },
   {
    "id": "alpha101_021",
@@ -781,7 +820,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.2733,
-   "rank": 21
+   "rank": 22
   },
   {
    "id": "kurtosis",
@@ -816,7 +855,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.2578,
-   "rank": 22
+   "rank": 23
   },
   {
    "id": "gen_9caded401d15",
@@ -855,7 +894,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.1999,
-   "rank": 23
+   "rank": 24
   },
   {
    "id": "alpha101_094",
@@ -890,7 +929,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.17,
-   "rank": 24
+   "rank": 25
   },
   {
    "id": "alpha101_047",
@@ -925,7 +964,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.1609,
-   "rank": 25
+   "rank": 26
   },
   {
    "id": "alpha101_024",
@@ -960,7 +999,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.0648,
-   "rank": 26
+   "rank": 27
   },
   {
    "id": "pv_corr",
@@ -995,7 +1034,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": 0.0509,
-   "rank": 27
+   "rank": 28
   },
   {
    "id": "alpha101_090",
@@ -1030,7 +1069,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.0337,
-   "rank": 28
+   "rank": 29
   },
   {
    "id": "gen_e71624a32849",
@@ -1069,7 +1108,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.2281,
-   "rank": 29
+   "rank": 30
   },
   {
    "id": "gen_9d7c4b49b682",
@@ -1108,7 +1147,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.3032,
-   "rank": 30
+   "rank": 31
   },
   {
    "id": "vw_mom",
@@ -1143,7 +1182,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.4132,
-   "rank": 31
+   "rank": 32
   },
   {
    "id": "alpha101_043",
@@ -1178,7 +1217,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.5156,
-   "rank": 32
+   "rank": 33
   },
   {
    "id": "alpha101_065",
@@ -1213,7 +1252,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -0.7026,
-   "rank": 33
+   "rank": 34
   },
   {
    "id": "alpha101_026",
@@ -1248,7 +1287,7 @@
    "verdict": "Predicts, costs eat it",
    "design_beats_luck": false,
    "score": -1.277,
-   "rank": 34
+   "rank": 35
   },
   {
    "id": "alpha101_068",
@@ -1283,7 +1322,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 6.0012,
-   "rank": 35
+   "rank": 36
   },
   {
    "id": "alpha101_050",
@@ -1318,7 +1357,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 2.0536,
-   "rank": 36
+   "rank": 37
   },
   {
    "id": "alpha101_032",
@@ -1353,7 +1392,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 1.5108,
-   "rank": 37
+   "rank": 38
   },
   {
    "id": "ath_distance",
@@ -1388,7 +1427,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.7749,
-   "rank": 38
+   "rank": 39
   },
   {
    "id": "alpha101_053",
@@ -1423,7 +1462,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.6526,
-   "rank": 39
+   "rank": 40
   },
   {
    "id": "alpha101_081",
@@ -1458,7 +1497,46 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.5876,
-   "rank": 40
+   "rank": 41
+  },
+  {
+   "id": "gen_1ed2b4356b21",
+   "name": "Generated alpha",
+   "family": "generated",
+   "kind": "cross-sectional",
+   "formula": "(covariance(rank((vwap / delay(high, 90))), correlation((vwap / open), log(volume), 90), 14) - rank(correlation((open / vwap), market, 3)))",
+   "paper": "cpeed alpha search (2026), found 2026-12-22 after 1495 formulas tried",
+   "paper_url": "",
+   "direction": "as published",
+   "rebalance": "weekly",
+   "coverage": 0.866,
+   "design_days": 2008,
+   "design_ic": 0.0243,
+   "design_ic_t": 4.6967,
+   "design_ls_sharpe": 0.315,
+   "design_ls_ann": 0.0912,
+   "design_ls_turnover": 64.7902,
+   "design_lo_sharpe": 0.4987,
+   "design_lo_ann": 0.4935,
+   "design_funding_ann": 0.0492,
+   "holdout_days": 883,
+   "holdout_ic": 0.0073,
+   "holdout_ic_t": 0.913,
+   "holdout_ls_sharpe": 0.4277,
+   "holdout_ls_ann": 0.0852,
+   "holdout_ls_turnover": 70.2356,
+   "holdout_lo_sharpe": -0.451,
+   "holdout_lo_ann": -0.3516,
+   "holdout_funding_ann": -0.0135,
+   "found": "2026-12-22",
+   "live_days": 0,
+   "live_ic": null,
+   "live_ls_return": null,
+   "same_bet_as": "",
+   "verdict": "No edge",
+   "design_beats_luck": false,
+   "score": 0.4277,
+   "rank": 42
   },
   {
    "id": "alpha101_037",
@@ -1493,7 +1571,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.4095,
-   "rank": 41
+   "rank": 43
   },
   {
    "id": "alpha101_061",
@@ -1528,7 +1606,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.3908,
-   "rank": 42
+   "rank": 44
   },
   {
    "id": "btc_ma20",
@@ -1550,7 +1628,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": 0.3718,
-   "rank": 43
+   "rank": 45
   },
   {
    "id": "mom_90d",
@@ -1585,7 +1663,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.3027,
-   "rank": 44
+   "rank": 46
   },
   {
    "id": "alpha101_030",
@@ -1620,7 +1698,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.2607,
-   "rank": 45
+   "rank": 47
   },
   {
    "id": "alpha101_067",
@@ -1655,7 +1733,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.2397,
-   "rank": 46
+   "rank": 48
   },
   {
    "id": "alpha101_085",
@@ -1690,7 +1768,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.2069,
-   "rank": 47
+   "rank": 49
   },
   {
    "id": "alpha101_071",
@@ -1725,7 +1803,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.1385,
-   "rank": 48
+   "rank": 50
   },
   {
    "id": "alpha101_074",
@@ -1760,7 +1838,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.1197,
-   "rank": 49
+   "rank": 51
   },
   {
    "id": "btc_donchian",
@@ -1782,7 +1860,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": 0.0973,
-   "rank": 50
+   "rank": 52
   },
   {
    "id": "btc_tsmom_28",
@@ -1804,7 +1882,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": 0.0777,
-   "rank": 51
+   "rank": 53
   },
   {
    "id": "alpha101_036",
@@ -1839,7 +1917,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": 0.0514,
-   "rank": 52
+   "rank": 54
   },
   {
    "id": "btc_ma200",
@@ -1861,7 +1939,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": 0.0131,
-   "rank": 53
+   "rank": 55
   },
   {
    "id": "btc_vol_managed",
@@ -1883,7 +1961,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": 0.0078,
-   "rank": 54
+   "rank": 56
   },
   {
    "id": "high_52w",
@@ -1918,7 +1996,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.0299,
-   "rank": 55
+   "rank": 57
   },
   {
    "id": "alpha101_101",
@@ -1953,7 +2031,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.0368,
-   "rank": 56
+   "rank": 58
   },
   {
    "id": "alpha101_005",
@@ -1988,7 +2066,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.0425,
-   "rank": 57
+   "rank": 59
   },
   {
    "id": "btc_tsmom_90",
@@ -2010,7 +2088,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": -0.0461,
-   "rank": 58
+   "rank": 60
   },
   {
    "id": "alpha101_076",
@@ -2045,7 +2123,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.0759,
-   "rank": 59
+   "rank": 61
   },
   {
    "id": "alpha101_088",
@@ -2080,7 +2158,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.0968,
-   "rank": 60
+   "rank": 62
   },
   {
    "id": "alpha101_072",
@@ -2115,7 +2193,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.1309,
-   "rank": 61
+   "rank": 63
   },
   {
    "id": "alpha101_033",
@@ -2150,7 +2228,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.1346,
-   "rank": 62
+   "rank": 64
   },
   {
    "id": "rev_1d",
@@ -2185,7 +2263,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.1448,
-   "rank": 63
+   "rank": 65
   },
   {
    "id": "alpha101_073",
@@ -2220,7 +2298,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.1619,
-   "rank": 64
+   "rank": 66
   },
   {
    "id": "alpha101_010",
@@ -2255,7 +2333,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.1743,
-   "rank": 65
+   "rank": 67
   },
   {
    "id": "alpha101_029",
@@ -2290,7 +2368,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2056,
-   "rank": 66
+   "rank": 68
   },
   {
    "id": "alpha101_002",
@@ -2321,11 +2399,11 @@
    "holdout_lo_sharpe": -0.6262,
    "holdout_lo_ann": -0.5063,
    "holdout_funding_ann": -0.0236,
-   "same_bet_as": "",
+   "same_bet_as": "gen_1ed2b4356b21",
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2212,
-   "rank": 67
+   "rank": 69
   },
   {
    "id": "alpha101_003",
@@ -2360,7 +2438,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2251,
-   "rank": 68
+   "rank": 70
   },
   {
    "id": "alpha101_052",
@@ -2395,7 +2473,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2305,
-   "rank": 69
+   "rank": 71
   },
   {
    "id": "autocorr_rev",
@@ -2430,7 +2508,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2377,
-   "rank": 70
+   "rank": 72
   },
   {
    "id": "alpha101_044",
@@ -2465,7 +2543,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2542,
-   "rank": 71
+   "rank": 73
   },
   {
    "id": "alpha101_064",
@@ -2500,7 +2578,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.2763,
-   "rank": 72
+   "rank": 74
   },
   {
    "id": "alpha101_040",
@@ -2535,7 +2613,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.292,
-   "rank": 73
+   "rank": 75
   },
   {
    "id": "alpha101_004",
@@ -2570,7 +2648,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3008,
-   "rank": 74
+   "rank": 76
   },
   {
    "id": "alpha101_006",
@@ -2605,7 +2683,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3018,
-   "rank": 75
+   "rank": 77
   },
   {
    "id": "alpha101_020",
@@ -2640,7 +2718,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3067,
-   "rank": 76
+   "rank": 78
   },
   {
    "id": "alpha101_018",
@@ -2675,7 +2753,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3124,
-   "rank": 77
+   "rank": 79
   },
   {
    "id": "alpha101_089",
@@ -2710,7 +2788,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3129,
-   "rank": 78
+   "rank": 80
   },
   {
    "id": "alpha101_016",
@@ -2745,7 +2823,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3438,
-   "rank": 79
+   "rank": 81
   },
   {
    "id": "alpha101_078",
@@ -2780,7 +2858,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3549,
-   "rank": 80
+   "rank": 82
   },
   {
    "id": "alpha101_077",
@@ -2815,7 +2893,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3587,
-   "rank": 81
+   "rank": 83
   },
   {
    "id": "alpha101_059",
@@ -2850,7 +2928,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3701,
-   "rank": 82
+   "rank": 84
   },
   {
    "id": "btc_monday",
@@ -2872,7 +2950,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": -0.3811,
-   "rank": 83
+   "rank": 85
   },
   {
    "id": "alpha101_051",
@@ -2907,7 +2985,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3884,
-   "rank": 84
+   "rank": 86
   },
   {
    "id": "alpha101_095",
@@ -2942,7 +3020,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.391,
-   "rank": 85
+   "rank": 87
   },
   {
    "id": "frog_pan",
@@ -2977,7 +3055,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.3943,
-   "rank": 86
+   "rank": 88
   },
   {
    "id": "alpha101_099",
@@ -3012,7 +3090,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.4482,
-   "rank": 87
+   "rank": 89
   },
   {
    "id": "btc_golden_cross",
@@ -3034,7 +3112,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": -0.4684,
-   "rank": 88
+   "rank": 90
   },
   {
    "id": "mom_7d",
@@ -3069,7 +3147,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.4823,
-   "rank": 89
+   "rank": 91
   },
   {
    "id": "rev_7d",
@@ -3104,7 +3182,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.4823,
-   "rank": 90
+   "rank": 92
   },
   {
    "id": "alpha101_054",
@@ -3139,7 +3217,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.4879,
-   "rank": 91
+   "rank": 93
   },
   {
    "id": "alpha101_098",
@@ -3174,7 +3252,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.4964,
-   "rank": 92
+   "rank": 94
   },
   {
    "id": "alpha101_014",
@@ -3209,7 +3287,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5008,
-   "rank": 93
+   "rank": 95
   },
   {
    "id": "alpha101_046",
@@ -3244,7 +3322,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5294,
-   "rank": 94
+   "rank": 96
   },
   {
    "id": "alpha101_075",
@@ -3279,7 +3357,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5325,
-   "rank": 95
+   "rank": 97
   },
   {
    "id": "alpha101_086",
@@ -3314,7 +3392,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5711,
-   "rank": 96
+   "rank": 98
   },
   {
    "id": "alpha101_080",
@@ -3349,7 +3427,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5737,
-   "rank": 97
+   "rank": 99
   },
   {
    "id": "alpha101_057",
@@ -3384,7 +3462,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5861,
-   "rank": 98
+   "rank": 100
   },
   {
    "id": "alpha101_066",
@@ -3419,7 +3497,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.5886,
-   "rank": 99
+   "rank": 101
   },
   {
    "id": "alpha101_009",
@@ -3454,7 +3532,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6103,
-   "rank": 100
+   "rank": 102
   },
   {
    "id": "alpha101_049",
@@ -3489,7 +3567,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6236,
-   "rank": 101
+   "rank": 103
   },
   {
    "id": "alpha101_001",
@@ -3524,7 +3602,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6321,
-   "rank": 102
+   "rank": 104
   },
   {
    "id": "alpha101_091",
@@ -3559,7 +3637,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6405,
-   "rank": 103
+   "rank": 105
   },
   {
    "id": "ma50_gap",
@@ -3594,7 +3672,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6599,
-   "rank": 104
+   "rank": 106
   },
   {
    "id": "alpha101_012",
@@ -3629,7 +3707,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6607,
-   "rank": 105
+   "rank": 107
   },
   {
    "id": "gen_07a15c882c1b",
@@ -3668,7 +3746,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6726,
-   "rank": 106
+   "rank": 108
   },
   {
    "id": "alpha101_011",
@@ -3703,7 +3781,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.6931,
-   "rank": 107
+   "rank": 109
   },
   {
    "id": "alpha101_100",
@@ -3738,7 +3816,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7034,
-   "rank": 108
+   "rank": 110
   },
   {
    "id": "alpha101_082",
@@ -3773,7 +3851,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7328,
-   "rank": 109
+   "rank": 111
   },
   {
    "id": "bollinger_rev",
@@ -3808,7 +3886,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7334,
-   "rank": 110
+   "rank": 112
   },
   {
    "id": "alpha101_039",
@@ -3843,7 +3921,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7424,
-   "rank": 111
+   "rank": 113
   },
   {
    "id": "alpha101_031",
@@ -3878,7 +3956,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7458,
-   "rank": 112
+   "rank": 114
   },
   {
    "id": "alpha101_034",
@@ -3913,7 +3991,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7586,
-   "rank": 113
+   "rank": 115
   },
   {
    "id": "btc_turn_of_month",
@@ -3935,7 +4013,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": -0.7654,
-   "rank": 114
+   "rank": 116
   },
   {
    "id": "alpha101_045",
@@ -3970,7 +4048,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.7752,
-   "rank": 115
+   "rank": 117
   },
   {
    "id": "alpha101_055",
@@ -4005,7 +4083,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.8007,
-   "rank": 116
+   "rank": 118
   },
   {
    "id": "mom_28d",
@@ -4040,7 +4118,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.827,
-   "rank": 117
+   "rank": 119
   },
   {
    "id": "alpha101_056",
@@ -4075,7 +4153,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.852,
-   "rank": 118
+   "rank": 120
   },
   {
    "id": "alpha101_027",
@@ -4110,7 +4188,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.8813,
-   "rank": 119
+   "rank": 121
   },
   {
    "id": "alpha101_084",
@@ -4141,11 +4219,11 @@
    "holdout_lo_sharpe": -0.5207,
    "holdout_lo_ann": -0.3929,
    "holdout_funding_ann": -0.0301,
-   "same_bet_as": "alpha101_002",
+   "same_bet_as": "alpha101_064",
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.8915,
-   "rank": 120
+   "rank": 122
   },
   {
    "id": "resid_mom",
@@ -4180,7 +4258,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.9216,
-   "rank": 121
+   "rank": 123
   },
   {
    "id": "alpha101_023",
@@ -4215,7 +4293,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.9309,
-   "rank": 122
+   "rank": 124
   },
   {
    "id": "alpha101_025",
@@ -4250,7 +4328,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.9466,
-   "rank": 123
+   "rank": 125
   },
   {
    "id": "alpha101_060",
@@ -4285,7 +4363,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.965,
-   "rank": 124
+   "rank": 126
   },
   {
    "id": "alpha101_083",
@@ -4320,7 +4398,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.9662,
-   "rank": 125
+   "rank": 127
   },
   {
    "id": "btc_weekend",
@@ -4342,7 +4420,7 @@
    "verdict": "No edge",
    "design_beats_luck": null,
    "score": -0.9749,
-   "rank": 126
+   "rank": 128
   },
   {
    "id": "macd",
@@ -4377,7 +4455,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -0.991,
-   "rank": 127
+   "rank": 129
   },
   {
    "id": "alpha101_038",
@@ -4412,7 +4490,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.0071,
-   "rank": 128
+   "rank": 130
   },
   {
    "id": "alpha101_058",
@@ -4447,7 +4525,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.0152,
-   "rank": 129
+   "rank": 131
   },
   {
    "id": "alpha101_087",
@@ -4482,7 +4560,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.0426,
-   "rank": 130
+   "rank": 132
   },
   {
    "id": "high_volume",
@@ -4517,7 +4595,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.0432,
-   "rank": 131
+   "rank": 133
   },
   {
    "id": "alpha101_008",
@@ -4552,7 +4630,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.0518,
-   "rank": 132
+   "rank": 134
   },
   {
    "id": "alpha101_079",
@@ -4587,7 +4665,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.1013,
-   "rank": 133
+   "rank": 135
   },
   {
    "id": "ma20_gap",
@@ -4622,7 +4700,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.1058,
-   "rank": 134
+   "rank": 136
   },
   {
    "id": "mom_28d_skip",
@@ -4657,7 +4735,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.1061,
-   "rank": 135
+   "rank": 137
   },
   {
    "id": "alpha101_017",
@@ -4692,7 +4770,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.1145,
-   "rank": 136
+   "rank": 138
   },
   {
    "id": "alpha101_019",
@@ -4727,7 +4805,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.1569,
-   "rank": 137
+   "rank": 139
   },
   {
    "id": "alpha101_041",
@@ -4762,7 +4840,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.2333,
-   "rank": 138
+   "rank": 140
   },
   {
    "id": "alpha101_070",
@@ -4797,7 +4875,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.2531,
-   "rank": 139
+   "rank": 141
   },
   {
    "id": "alpha101_022",
@@ -4832,7 +4910,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.3108,
-   "rank": 140
+   "rank": 142
   },
   {
    "id": "alpha101_028",
@@ -4867,7 +4945,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.3653,
-   "rank": 141
+   "rank": 143
   },
   {
    "id": "rsi_rev",
@@ -4902,7 +4980,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.3682,
-   "rank": 142
+   "rank": 144
   },
   {
    "id": "efficiency_ratio",
@@ -4937,7 +5015,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.3924,
-   "rank": 143
+   "rank": 145
   },
   {
    "id": "mom_14d",
@@ -4972,7 +5050,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.4433,
-   "rank": 144
+   "rank": 146
   },
   {
    "id": "gen_c49d2ae97bd9",
@@ -5011,7 +5089,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.4579,
-   "rank": 145
+   "rank": 147
   },
   {
    "id": "alpha101_063",
@@ -5046,7 +5124,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.5011,
-   "rank": 146
+   "rank": 148
   },
   {
    "id": "alpha101_093",
@@ -5081,7 +5159,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.5105,
-   "rank": 147
+   "rank": 149
   },
   {
    "id": "alpha101_048",
@@ -5116,7 +5194,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.5222,
-   "rank": 148
+   "rank": 150
   },
   {
    "id": "alpha101_069",
@@ -5151,7 +5229,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.6305,
-   "rank": 149
+   "rank": 151
   },
   {
    "id": "alpha101_013",
@@ -5186,7 +5264,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -1.7968,
-   "rank": 150
+   "rank": 152
   },
   {
    "id": "alpha101_062",
@@ -5221,7 +5299,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -2.0402,
-   "rank": 151
+   "rank": 153
   },
   {
    "id": "alpha101_015",
@@ -5256,7 +5334,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -2.0918,
-   "rank": 152
+   "rank": 154
   },
   {
    "id": "alpha101_035",
@@ -5291,7 +5369,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": -2.7737,
-   "rank": 153
+   "rank": 155
   },
   {
    "id": "alpha101_092",
@@ -5326,7 +5404,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": null,
-   "rank": 154
+   "rank": 156
   },
   {
    "id": "alpha101_096",
@@ -5361,7 +5439,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": null,
-   "rank": 155
+   "rank": 157
   },
   {
    "id": "alpha101_097",
@@ -5396,7 +5474,7 @@
    "verdict": "No edge",
    "design_beats_luck": false,
    "score": null,
-   "rank": 156
+   "rank": 158
   }
  ]
 }

@@ -1,26 +1,26 @@
 {
- "date": "2026-12-21",
- "papers": 38230,
- "arxiv": 27138,
- "crypto": 2779,
- "testable": 5067,
+ "date": "2026-12-22",
+ "papers": 38268,
+ "arxiv": 27176,
+ "crypto": 2782,
+ "testable": 5071,
  "crypto_testable": 499,
- "new_this_run": 0,
- "new_testable": 0,
+ "new_this_run": 38,
+ "new_testable": 5,
  "families": [
   {
    "family": "machine_learning",
-   "papers": 4132,
+   "papers": 4135,
    "crypto": 430
   },
   {
    "family": "sentiment_alt",
-   "papers": 2276,
+   "papers": 2277,
    "crypto": 354
   },
   {
    "family": "factor_model",
-   "papers": 1811,
+   "papers": 1813,
    "crypto": 100
   },
   {
@@ -30,7 +30,7 @@
   },
   {
    "family": "options_vol_surface",
-   "papers": 1249,
+   "papers": 1250,
    "crypto": 27
   },
   {
@@ -40,18 +40,18 @@
   },
   {
    "family": "reversal",
-   "papers": 598,
+   "papers": 599,
    "crypto": 27
   },
   {
    "family": "momentum",
-   "papers": 410,
+   "papers": 412,
    "crypto": 56
   },
   {
    "family": "carry_funding",
-   "papers": 356,
-   "crypto": 47
+   "papers": 357,
+   "crypto": 48
   },
   {
    "family": "liquidity_size",
@@ -60,7 +60,7 @@
   },
   {
    "family": "volume",
-   "papers": 248,
+   "papers": 250,
    "crypto": 45
   },
   {
@@ -70,8 +70,8 @@
   },
   {
    "family": "onchain",
-   "papers": 228,
-   "crypto": 154
+   "papers": 230,
+   "crypto": 156
   },
   {
    "family": "pairs_statarb",
@@ -95,8 +95,8 @@
   },
   {
    "family": "lottery_max",
-   "papers": 86,
-   "crypto": 11
+   "papers": 87,
+   "crypto": 12
   },
   {
    "family": "high_52w",
@@ -247,11 +247,11 @@
   },
   {
    "year": 2025,
-   "papers": 3081
+   "papers": 3080
   },
   {
    "year": 2026,
-   "papers": 4744
+   "papers": 4783
   }
  ]
 }

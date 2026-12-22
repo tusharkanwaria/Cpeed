@@ -1,8 +1,8 @@
-# Research status, 2026-12-21
+# Research status, 2026-12-22
 
-**Paper catalogue:** 38,230 papers (27,138 from arXiv q-fin), 2,779 about crypto, 5,067 describing a strategy testable on daily prices. New in this run: 0, of which 0 testable.
+**Paper catalogue:** 38,268 papers (27,176 from arXiv q-fin), 2,782 about crypto, 5,071 describing a strategy testable on daily prices. New in this run: 38, of which 5 testable.
 
-**Leaderboard:** 156 strategies from papers and the alpha search, 302 versions tested; 1,384 generated formulas tried in total, 12 kept. Luck threshold (best design Sharpe of that many noise strategies): 1.62. BTC Sharpe: design 1.10, hold-out 0.18.
+**Leaderboard:** 158 strategies from papers and the alpha search, 306 versions tested; 2,044 generated formulas tried in total, 14 kept. Luck threshold (best design Sharpe of that many noise strategies): 1.61. BTC Sharpe: design 1.10, hold-out 0.18.
 
 ## Breakthroughs
 
@@ -27,3 +27,11 @@ None today.
 | 13 | neg_skew | Predicts, costs eat it | 0.65 | Amaya, Christoffersen, Jacobs, Vasquez (2015), Does Realized Skewness  |
 | 14 | gen_3833e810a71f | Predicts, costs eat it | 0.64 | cpeed alpha search (2026), found 2026-12-22 after 1047 formulas tried |
 | 15 | bab | Predicts, costs eat it | 0.58 | Frazzini, Pedersen (2014), Betting Against Beta |
+
+## New testable papers
+
+- [APS: Multi-Resolution Neural and Linear Price-Path Signals Beyond Momentum in Large U.S. Stocks](https://arxiv.org/abs/2612.31420) (momentum, reversal, volume)
+- [RNAD: A Regime-Normalized, Tail-Robust and Direction-Aware Loss for Deep Time-Series Forecasting](https://arxiv.org/abs/2612.31595) (machine_learning)
+- [Learning to Filter and Control: A Deep FBSDE Approach to Partial Information](https://arxiv.org/abs/2612.32551) (machine_learning)
+- [Beyond Sentiment: Common Risk Factors from Language-Model Representations](https://arxiv.org/abs/2612.33508) (momentum, carry_funding, factor_model, sentiment_alt)
+- [What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation](https://arxiv.org/abs/2612.34895) (volume)

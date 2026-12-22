@@ -1,0 +1,62 @@
+[
+ {
+  "id": "arxiv:2612.31420",
+  "url": "https://arxiv.org/abs/2612.31420",
+  "title": "APS: Multi-Resolution Neural and Linear Price-Path Signals Beyond Momentum in Large U.S. Stocks",
+  "date": "2026-11-01",
+  "families": [
+   "momentum",
+   "reversal",
+   "volume"
+  ],
+  "crypto": false,
+  "abstract": "We develop APS, a cross-sectional stock-ranking signal based solely on past prices and trading volume, in two forms: APS-Linear, a regularized linear model using 69 monthly price-path features, and APS-MRCR, a multi-resolution convolutional-recurrent network that also processes daily trading data. APS-MRCR uses two encoders for the past 60 trading days and stock-market co-movement, plus a feed-forward encoder for monthly features. Each branch estimates next-month return rank and predictive variance; an uncertainty-aware gate combines their forecasts at the stock level. Forecasts and portfolios are monthly. Across 501 large U.S. stocks from January 2017 to June 2026, one pre-specified APS-MRCR more than doubles APS-Linear's rank correlation with next-month returns (0.032 vs. 0.014). In Fama-MacBeth regressions controlling for APS-Linear, momentum, short-term reversal, and size, APS-MRCR has a positive, significant coefficient in all six evaluation windows under both value and equal weighting (t = 2.0 to 3.6), while APS-Linear does not. The incremental signal persists across weighting schemes and within the largest third of the index, unlike tree-based models. Its stronger equal-weighted portfolio effect is consistent with greater exposure to smaller firms, where the signal is strongest. The result also survives controls for a nonlinear monthly benchmark and a monthly-input version of the same network, at the 5% level in every equal-weighted window and 10% in every value-weighted window, suggesting that daily input resolution contributes distinct information. In all 48 portfolio categories, the best fixed-weight APS-MRCR/APS-Linear combination improves on the linear component and beats the best linear and momentum strategies. Results indicate predictive, not causal, relationships."
+ },
+ {
+  "id": "arxiv:2612.31595",
+  "url": "https://arxiv.org/abs/2612.31595",
+  "title": "RNAD: A Regime-Normalized, Tail-Robust and Direction-Aware Loss for Deep Time-Series Forecasting",
+  "date": "2026-10-31",
+  "families": [
+   "machine_learning"
+  ],
+  "crypto": false,
+  "abstract": "Financial time-series forecasting is commonly optimized with mean squared error (MSE), yet volatility clustering, heavy tails, and regime shifts make a fixed quadratic objective poorly suited. Existing robust losses improve resistance to extreme errors but lack adaptive volatility normalization and explicit directional supervision, while directional objectives such as Generalized Mean Absolute Directional Loss (GMADL) do not integrate volatility scaling, tail adaptation, and noise-aware directional weighting. We introduce Regime-Normalized Adaptive Directional Loss (RNAD), a model-agnostic training objective combining online volatility normalization via batch-scale estimates and an exponential moving average, tail-gated interpolation between quadratic and Charbonnier penalties, and noise-gated directional supervision that attenuates near-zero returns. RNAD requires no architectural changes, adds only a scalar state buffer, and incurs no inference-time overhead. Across nine financial assets, four architectures (PatchTST, iTransformer, N-HiTS, TimeXer), five losses, and three seeds under chronological splits, RNAD achieves the lowest mean RMSE for every backbone, reducing RMSE by 0.086-0.882 units versus the strongest non-RNAD baseline. It also improves MAE and directional accuracy (DA), with the lowest RMSE on all nine assets when paired with PatchTST. Four-step forecasts on US500 and USDJPY improve average DA by 2.39 and 1.41 percentage points, respectively, and reduce flattened RMSE on US500 by 0.3%. Ablations identify directional supervision as the main contributor, with tail adaptation and noise gating providing complementary, regime-dependent gains. Overall, adaptive, volatility-aware loss design offers a lightweight route to better numerical accuracy and directional consistency across financial forecasting architectures."
+ },
+ {
+  "id": "arxiv:2612.32551",
+  "url": "https://arxiv.org/abs/2612.32551",
+  "title": "Learning to Filter and Control: A Deep FBSDE Approach to Partial Information",
+  "date": "2026-12-19",
+  "families": [
+   "machine_learning"
+  ],
+  "crypto": false,
+  "abstract": "Stochastic control problems with latent factors arise naturally in many applications involving decision-making under uncertainty, yet they often do not admit closed-form optimal strategies. Moreover, when the state space is high-dimensional, or when the filter has no closed form, approximating optimal controls often proves challenging. Here, we propose a deep learning method that scales well with dimension and can handle settings where no closed-form filters are available. In our approach, a recurrent neural network first learns the filter from simulated paths of the latent factor and the observations. We then use a deep Picard iteration to solve the forward-backward stochastic differential equation that characterizes the optimal control, with the learned filter in place of the exact one. We test the method on two classes of control problems with latent information: multi-asset optimal execution, with both linear and nonlinear filters, and portfolio selection. Through extensive numerical experiments with up to $50$ assets, we demonstrate that the learned policies are close to optimal, with mean relative control errors below 2.5\\% and estimated mean relative value losses below 0.05\\%."
+ },
+ {
+  "id": "arxiv:2612.33508",
+  "url": "https://arxiv.org/abs/2612.33508",
+  "title": "Beyond Sentiment: Common Risk Factors from Language-Model Representations",
+  "date": "2026-12-20",
+  "families": [
+   "momentum",
+   "carry_funding",
+   "factor_model",
+   "sentiment_alt"
+  ],
+  "crypto": false,
+  "abstract": "A single headline announcing higher oil prices can be good news for producers and bad news for airlines, so firms can share an economic topic while carrying opposing risk exposures. Without using historical returns, we recover factor-mimicking portfolio weights by applying optimal transport to prior-year language-model representations and extracting ten Spectral Peer Factors from the resulting barycentric peer graph. Across 100 U.S.-listed equities from 2018 to 2026, these portfolios carry no significant unconditional alpha relative to standard factors while spanning recognizable economic axes, including Financials versus Technology (tracking HML) and Energy (tracking crude oil). Factors fixed from 2017 news alone lift held-out adjusted $R^2$ by $+5.65$ percentage points over standard factors through 2025 ($+2.26$ percentage points above a random-portfolio floor), beating annually updated topics and mean-embedding PCA. These persistent business representations also confound rolling return-trained sentiment probes: score shifts track recent factor winners primarily through firm identity and own-firm momentum (0.248 on overlapping halves), while pure cross-firm drift across disjoint firms is much smaller (0.062) and sensitive to price-recap filtering; subtracting prior-year firm identity eliminates full-panel drift and attenuates cross-firm alignment toward zero."
+ },
+ {
+  "id": "arxiv:2612.34895",
+  "url": "https://arxiv.org/abs/2612.34895",
+  "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
+  "date": "2026-12-21",
+  "families": [
+   "volume"
+  ],
+  "crypto": false,
+  "abstract": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX.NA.IG and 93% less for CDX.NA.HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure."
+ }
+]
