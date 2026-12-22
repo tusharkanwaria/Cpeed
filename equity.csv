@@ -5,3 +5,5 @@ date,strategy,capital,holdings,pnl,fees,trades
 2026-12-20,tsmom_majors,10000.0,0.0,0.0,0.0,0
 2026-12-21,trend_filter,10000.0,0.0,0.0,0.0,0
 2026-12-21,tsmom_majors,10000.0,0.0,0.0,0.0,0
+2026-12-22,trend_filter,10000.0,0.0,0.0,0.0,0
+2026-12-22,tsmom_majors,10000.0,0.0,0.0,0.0,0
