@@ -1,12 +1,12 @@
 {
- "date": "2026-12-22",
- "papers": 38268,
- "arxiv": 27176,
+ "date": "2026-12-23",
+ "papers": 38277,
+ "arxiv": 27185,
  "crypto": 2782,
- "testable": 5071,
+ "testable": 5072,
  "crypto_testable": 499,
- "new_this_run": 38,
- "new_testable": 5,
+ "new_this_run": 9,
+ "new_testable": 1,
  "families": [
   {
    "family": "machine_learning",
@@ -40,7 +40,7 @@
   },
   {
    "family": "reversal",
-   "papers": 599,
+   "papers": 600,
    "crypto": 27
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "family": "pairs_statarb",
-   "papers": 224,
+   "papers": 225,
    "crypto": 14
   },
   {
@@ -251,7 +251,7 @@
   },
   {
    "year": 2026,
-   "papers": 4783
+   "papers": 4792
   }
  ]
 }

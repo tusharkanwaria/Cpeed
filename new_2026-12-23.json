@@ -1,0 +1,14 @@
+[
+ {
+  "id": "arxiv:2612.35567",
+  "url": "https://arxiv.org/abs/2612.35567",
+  "title": "Pairs Trading: A Change Point Perspective",
+  "date": "2026-07-29",
+  "families": [
+   "reversal",
+   "pairs_statarb"
+  ],
+  "crypto": false,
+  "abstract": "The profitability of pairs trading relies fundamentally on the timely mean reversion of the spread between two historically cointegrated assets. However, financial crises, structural breaks, and regime shifts often cause these cointegrating relationships to break down temporarily, exposing traders to prolonged drawdowns. Additionally, these linkages can just as suddenly re-emerge during recovery periods. This paper addresses two critical operational questions in pairs trading: when to pause the strategy to avoid losses, and when to safely resume it. We formalize these dilemmas as an online change point detection problem and propose a sequential monitoring procedure that flags the earliest transition between states of strong and weak mean reversion in the spread. Our framework accommodates practical settings where the hedge ratio is either known a priori or unknown. For the latter it requires to be estimated from historical data. Theoretically, we derive strong guarantees on the expected detection delay of the procedure, and demonstrate that our procedure is unimprovable, up to logarithmic terms, from a minimax perspective. Empirically, we illustrate the practical value of the framework by incorporating our detector's signals into a live pairs trading strategy, and demonstrate substantial performance gains, evidenced by a marked improvement in the Sharpe ratio over the standard unmonitored implementation."
+ }
+]
