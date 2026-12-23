@@ -1,0 +1,336 @@
+{
+ "base": {
+  "design_ls_sharpe": 1.2704003077539086,
+  "holdout_ls_sharpe": 1.6492942223587177,
+  "design_ic_t": 14.59638120973243,
+  "holdout_ic_t": 11.552895839078172,
+  "holdout_ls_ann": 0.4882664074962649,
+  "holdout_lo_sharpe": 0.28052451588162103,
+  "verdict": "Edge (long/short)",
+  "rebalance": "daily",
+  "direction": "as built"
+ },
+ "lookback": {
+  "10": {
+   "design_ls_sharpe": 0.7617477493820912,
+   "holdout_ls_sharpe": 0.9421209518242049,
+   "design_ic_t": 12.432362310193623,
+   "holdout_ic_t": 10.403321548158859,
+   "holdout_ls_ann": 0.28309562076756584,
+   "holdout_lo_sharpe": -0.1267359572753362,
+   "verdict": "Predicts, costs eat it",
+   "rebalance": "daily",
+   "direction": "as built"
+  },
+  "20": {
+   "design_ls_sharpe": 0.9587416055761505,
+   "holdout_ls_sharpe": 1.5322359054204717,
+   "design_ic_t": 13.357837873123605,
+   "holdout_ic_t": 10.787420639725292,
+   "holdout_ls_ann": 0.421753323902683,
+   "holdout_lo_sharpe": 0.37290720137163036,
+   "verdict": "Predicts, costs eat it",
+   "rebalance": "weekly",
+   "direction": "as built"
+  },
+  "45": {
+   "design_ls_sharpe": 1.2892591400469662,
+   "holdout_ls_sharpe": 1.8324880585305101,
+   "design_ic_t": 13.130025008632726,
+   "holdout_ic_t": 12.045345477331658,
+   "holdout_ls_ann": 0.528130302985412,
+   "holdout_lo_sharpe": 0.1934858137172983,
+   "verdict": "Edge (long/short)",
+   "rebalance": "daily",
+   "direction": "as built"
+  },
+  "60": {
+   "design_ls_sharpe": 1.3402469184567574,
+   "holdout_ls_sharpe": 1.5688322581184226,
+   "design_ic_t": 13.177553295241582,
+   "holdout_ic_t": 11.531203702158198,
+   "holdout_ls_ann": 0.44405407000124847,
+   "holdout_lo_sharpe": 0.16096242889886497,
+   "verdict": "Edge (long/short)",
+   "rebalance": "daily",
+   "direction": "as built"
+  },
+  "90": {
+   "design_ls_sharpe": 0.9000108426336527,
+   "holdout_ls_sharpe": 1.503180059263047,
+   "design_ic_t": 12.561016128211037,
+   "holdout_ic_t": 11.053159728889195,
+   "holdout_ls_ann": 0.42472507787031827,
+   "holdout_lo_sharpe": 0.13580565679110063,
+   "verdict": "Predicts, costs eat it",
+   "rebalance": "daily",
+   "direction": "as built"
+  },
+  "min_smoothed_5d": {
+   "design_ls_sharpe": 1.2785808260849896,
+   "holdout_ls_sharpe": 1.7897655601525462,
+   "design_ic_t": 14.061183091962661,
+   "holdout_ic_t": 11.730895866280784,
+   "holdout_ls_ann": 0.5244449665965628,
+   "holdout_lo_sharpe": 0.23855188511111663,
+   "verdict": "Edge (long/short)",
+   "rebalance": "daily",
+   "direction": "as built"
+  }
+ },
+ "late": {
+  "1": {
+   "design_ls_sharpe": 1.2860305815778321,
+   "holdout_ls_sharpe": 1.6587293760342037,
+   "design_ic_t": 14.638757371734549,
+   "holdout_ic_t": 11.615482718445172,
+   "holdout_ls_ann": 0.48527790152977024,
+   "holdout_lo_sharpe": 0.15341243922803516,
+   "verdict": "Edge (long/short)",
+   "rebalance": "daily",
+   "direction": "as built"
+  },
+  "2": {
+   "design_ls_sharpe": 1.2560185797708807,
+   "holdout_ls_sharpe": 1.7940787394779807,
+   "design_ic_t": 14.277310486667735,
+   "holdout_ic_t": 11.61663603193851,
+   "holdout_ls_ann": 0.5244483411248719,
+   "holdout_lo_sharpe": 0.16289538917665697,
+   "verdict": "Edge (long/short)",
+   "rebalance": "daily",
+   "direction": "as built"
+  }
+ },
+ "costs": {
+  "daily_15bps": {
+   "design_ls_sharpe": 1.2704003077539086,
+   "holdout_ls_sharpe": 1.6492942223587177,
+   "holdout_ls_ann": 0.4882664074962649,
+   "turnover_per_year": 38.09130560120867
+  },
+  "daily_30bps": {
+   "design_ls_sharpe": 1.091774675259257,
+   "holdout_ls_sharpe": 1.4627549958208435,
+   "holdout_ls_ann": 0.4333373021676664,
+   "turnover_per_year": 38.09130560120867
+  },
+  "daily_50bps": {
+   "design_ls_sharpe": 0.8536103338052218,
+   "holdout_ls_sharpe": 1.2140401537660677,
+   "holdout_ls_ann": 0.3600984950628685,
+   "turnover_per_year": 38.09130560120867
+  },
+  "weekly_15bps": {
+   "design_ls_sharpe": 1.208992907052778,
+   "holdout_ls_sharpe": 1.825322616732528,
+   "holdout_ls_ann": 0.4999371950832949,
+   "turnover_per_year": 24.094051456917267
+  },
+  "weekly_30bps": {
+   "design_ls_sharpe": 1.0904982339336398,
+   "holdout_ls_sharpe": 1.6983919325126695,
+   "holdout_ls_ann": 0.4655812550808823,
+   "turnover_per_year": 24.094051456917267
+  },
+  "weekly_50bps": {
+   "design_ls_sharpe": 0.9322313779575846,
+   "holdout_ls_sharpe": 1.528645525601854,
+   "holdout_ls_ann": 0.41977333507766534,
+   "turnover_per_year": 24.094051456917267
+  }
+ },
+ "by_year": {
+  "2019": {
+   "ls_sharpe": 0.8335956225559887,
+   "ls_ann": 0.29428375990995015,
+   "ic_t": 3.4645141833446345
+  },
+  "2020": {
+   "ls_sharpe": 1.9469672342381963,
+   "ls_ann": 0.5468719510036025,
+   "ic_t": 5.2688418366719585
+  },
+  "2021": {
+   "ls_sharpe": 1.9624411850460848,
+   "ls_ann": 0.8314391865668973,
+   "ic_t": 7.437668411650851
+  },
+  "2022": {
+   "ls_sharpe": 1.852956747608786,
+   "ls_ann": 0.533586617668562,
+   "ic_t": 10.571905364946304
+  },
+  "2023": {
+   "ls_sharpe": -1.0151845867667089,
+   "ls_ann": -0.30426808870922656,
+   "ic_t": 7.051725561109657
+  },
+  "2024": {
+   "ls_sharpe": 2.3917805155513485,
+   "ls_ann": 0.604419614654185,
+   "ic_t": 5.484864419694129
+  },
+  "2025": {
+   "ls_sharpe": 1.713934184391812,
+   "ls_ann": 0.5323291522275088,
+   "ic_t": 7.478527837481955
+  },
+  "2026": {
+   "ls_sharpe": 1.5415599116078513,
+   "ls_ann": 0.46106217186413945,
+   "ic_t": 9.831149053689892
+  }
+ },
+ "holdout_without_3_worst_market_months": {
+  "months_dropped": [
+   "2025-11",
+   "2026-11",
+   "2026-01"
+  ],
+  "ls_sharpe": 1.490122198911888,
+  "ls_ann": 0.4401873335553875
+ },
+ "holdout_by_market_day": {
+  "up_days_ls_mean_bps": -63.87579437349859,
+  "down_days_ls_mean_bps": 86.70778254626765
+ },
+ "legs": {
+  "design": {
+   "long_minus_avg_ann": 0.5222993148387854,
+   "long_minus_avg_sharpe": 1.7140030006431402,
+   "avg_minus_short_ann": 0.38465430607927853,
+   "avg_minus_short_sharpe": 0.8306612239176168
+  },
+  "holdout": {
+   "long_minus_avg_ann": 0.6400714832171345,
+   "long_minus_avg_sharpe": 2.3412418965584414,
+   "avg_minus_short_ann": 0.6951553586600938,
+   "avg_minus_short_sharpe": 1.8809384551278352
+  }
+ },
+ "alpha_vs_known_bets": {
+  "design": {
+   "alpha_ann": 0.31427034092900763,
+   "alpha_t": 2.6760780559037736,
+   "r2": 0.4013395905529742,
+   "days": 2008,
+   "betas": {
+    "amihud": -0.075,
+    "low_vol": 0.43,
+    "max_effect": 0.215,
+    "idio_vol": -0.025,
+    "size": 0.218
+   }
+  },
+  "holdout": {
+   "alpha_ann": 0.1202590407182266,
+   "alpha_t": 1.2422046875472992,
+   "r2": 0.7316175898957458,
+   "days": 883,
+   "betas": {
+    "amihud": 0.457,
+    "low_vol": 0.582,
+    "max_effect": 0.085,
+    "idio_vol": -0.156,
+    "size": -0.169
+   }
+  },
+  "all": {
+   "alpha_ann": 0.29826465036767946,
+   "alpha_t": 2.9389146237489068,
+   "r2": 0.47177051213057364,
+   "days": 2891,
+   "betas": {
+    "amihud": 0.056,
+    "low_vol": 0.497,
+    "max_effect": 0.199,
+    "idio_vol": -0.097,
+    "size": 0.128
+   }
+  }
+ },
+ "market_exposure": {
+  "universe_avg": {
+   "design": {
+    "beta": -0.045925651123951854,
+    "hedged_sharpe": 1.4844029945246184,
+    "hedged_ann": 0.4231998365091115
+   },
+   "holdout": {
+    "beta": -0.2221163535373133,
+    "hedged_sharpe": 1.4738158634474103,
+    "hedged_ann": 0.3668281274185326
+   },
+   "2019": 2.14746326427569,
+   "2020": 1.748693804897847,
+   "2021": 2.2346670201291743,
+   "2022": 1.1595539199321372,
+   "2023": -0.5047556793924125,
+   "2024": 3.2138250254542986,
+   "2025": 1.3739439336281414,
+   "2026": 0.9541986522753636
+  },
+  "btc": {
+   "design": {
+    "beta": 0.008152663703731427,
+    "hedged_sharpe": 1.180159527312625,
+    "hedged_ann": 0.3640275220846114
+   },
+   "holdout": {
+    "beta": -0.16050360185183182,
+    "hedged_sharpe": 1.6425102547284889,
+    "hedged_ann": 0.47522204017103475
+   },
+   "2019": -1.2444680016273317,
+   "2020": 1.812232098614649,
+   "2021": 2.037638071826702,
+   "2022": 1.5664416017595912,
+   "2023": -0.12450022624708178,
+   "2024": 3.0825504071290473,
+   "2025": 1.5247958057581374,
+   "2026": 1.32552313509696
+  }
+ },
+ "capacity": {
+  "median_adv_of_shorted_coins_usd": 36279723.548829995,
+  "p10_adv_of_shorted_coins_usd": 10215182.8830936,
+  "coins_shorted_per_day": 13.010192525481314,
+  "note": "1% of the 10th-percentile coin's daily traded value per name is a rough ceiling"
+ },
+ "universe": {
+  "20": {
+   "design_ls_sharpe": 1.2677565675209674,
+   "holdout_ls_sharpe": 2.283465126945712,
+   "design_ic_t": 12.79146830738965,
+   "holdout_ic_t": 11.034302754943777,
+   "holdout_ls_ann": 0.6659807193175503,
+   "holdout_lo_sharpe": 0.3431577447792519,
+   "verdict": "Edge (long/short)",
+   "rebalance": "weekly",
+   "direction": "as built"
+  },
+  "50": {
+   "design_ls_sharpe": 1.0256036005619251,
+   "holdout_ls_sharpe": 1.5631076643537765,
+   "design_ic_t": 14.059914039931746,
+   "holdout_ic_t": 12.840039958761817,
+   "holdout_ls_ann": 0.4086120417408759,
+   "holdout_lo_sharpe": 0.18922541122766667,
+   "verdict": "Edge (long/short)",
+   "rebalance": "weekly",
+   "direction": "as built"
+  },
+  "100": {
+   "design_ls_sharpe": 0.8088341741790546,
+   "holdout_ls_sharpe": 0.6120597644498214,
+   "design_ic_t": 13.862645894382258,
+   "holdout_ic_t": 16.357389058048355,
+   "holdout_ls_ann": 0.14213550054722368,
+   "holdout_lo_sharpe": -0.12558531493121933,
+   "verdict": "Predicts, costs eat it",
+   "rebalance": "daily",
+   "direction": "as built"
+  }
+ }
+}

@@ -1,0 +1,1052 @@
+{
+ "value_aanv30": {
+  "top30": {
+   "id": "aanv30_top30",
+   "kind": "cross-sectional",
+   "direction": "as built",
+   "rebalance": "weekly",
+   "coverage": 1.0,
+   "design_days": 1980,
+   "design_ic": 0.0139,
+   "design_ic_t": 2.081,
+   "design_ls_sharpe": 0.4466,
+   "design_ls_ann": 0.1492,
+   "design_ls_turnover": 10.2925,
+   "design_lo_sharpe": 0.8885,
+   "design_lo_ann": 0.9251,
+   "design_funding_ann": 0.0674,
+   "holdout_days": 771,
+   "holdout_ic": -0.01,
+   "holdout_ic_t": -1.0729,
+   "holdout_ls_sharpe": -1.2519,
+   "holdout_ls_ann": -0.2193,
+   "holdout_ls_turnover": 11.8161,
+   "holdout_lo_sharpe": -0.7027,
+   "holdout_lo_ann": -0.5186,
+   "holdout_funding_ann": 0.0193,
+   "verdict": "No edge",
+   "coins_per_day_median": 12.0,
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 0.44657459190499377,
+     "holdout_ls_sharpe": -1.2518744431888422,
+     "holdout_lo_sharpe": -0.7027048396935717
+    },
+    "30bps": {
+     "design_ls_sharpe": 0.40024354102269477,
+     "holdout_ls_sharpe": -1.3525403356201529,
+     "holdout_lo_sharpe": -0.7257626577413168
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 0.44657459190499377,
+     "holdout_ls_sharpe": -1.2518744431888422,
+     "holdout_lo_sharpe": -0.7027048396935717
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 0.40024354102269477,
+     "holdout_ls_sharpe": -1.3525403356201529,
+     "holdout_lo_sharpe": -0.7257626577413168
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": 0.06669345148240047,
+      "ic_t": -0.09675303963435433,
+      "days": 365
+     },
+     "2020": {
+      "ls_sharpe": 0.03916378064481902,
+      "ic_t": 0.7583650027370533,
+      "days": 366
+     },
+     "2021": {
+      "ls_sharpe": 1.114608714517344,
+      "ic_t": 1.6364944186474502,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 0.07081488922696338,
+      "ic_t": 1.026060623085016,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": 0.004599791166566502,
+      "ic_t": 1.6062925461112525,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 0.6517381418832394,
+      "ic_t": 0.4130442451605081,
+      "days": 240
+     },
+     "2025": {
+      "ls_sharpe": -0.7921947530158888,
+      "ic_t": -1.1553021069801281,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": -1.9227713417637793,
+      "ic_t": -1.2408248626652212,
+      "days": 320
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.45545116676799813,
+     "amihud": 0.06851055108435403,
+     "low_vol": 0.10079161605312072,
+     "max_effect": 0.10138600488087193,
+     "idio_vol": 0.11181471234803103,
+     "size": 0.12216529306401586
+    }
+   }
+  },
+  "top50": {
+   "id": "aanv30_top50",
+   "kind": "cross-sectional",
+   "direction": "as built",
+   "rebalance": "weekly",
+   "coverage": 1.0,
+   "design_days": 2008,
+   "design_ic": 0.0179,
+   "design_ic_t": 2.9726,
+   "design_ls_sharpe": 0.4296,
+   "design_ls_ann": 0.1282,
+   "design_ls_turnover": 9.3262,
+   "design_lo_sharpe": 0.8142,
+   "design_lo_ann": 0.7794,
+   "design_funding_ann": 0.0562,
+   "holdout_days": 883,
+   "holdout_ic": -0.0011,
+   "holdout_ic_t": -0.1285,
+   "holdout_ls_sharpe": 0.3231,
+   "holdout_ls_ann": 0.0584,
+   "holdout_ls_turnover": 9.4426,
+   "holdout_lo_sharpe": 0.0931,
+   "holdout_lo_ann": 0.0692,
+   "holdout_funding_ann": 0.0233,
+   "verdict": "No edge",
+   "coins_per_day_median": 17.0,
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 0.4295999171525249,
+     "holdout_ls_sharpe": 0.32309958399791405,
+     "holdout_lo_sharpe": 0.09313925087910739
+    },
+    "30bps": {
+     "design_ls_sharpe": 0.38263620338546395,
+     "holdout_ls_sharpe": 0.2446453643118839,
+     "holdout_lo_sharpe": 0.07436037355593703
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 0.4295999171525249,
+     "holdout_ls_sharpe": 0.32309958399791405,
+     "holdout_lo_sharpe": 0.09313925087910739
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 0.38263620338546395,
+     "holdout_ls_sharpe": 0.2446453643118839,
+     "holdout_lo_sharpe": 0.07436037355593703
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": 0.14239194624943172,
+      "ic_t": 0.405580191994048,
+      "days": 365
+     },
+     "2020": {
+      "ls_sharpe": -0.20572422178733324,
+      "ic_t": 0.9979304017553027,
+      "days": 366
+     },
+     "2021": {
+      "ls_sharpe": 0.9770945758306737,
+      "ic_t": 1.7031348303785594,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 0.979873710129932,
+      "ic_t": 1.4555469697399501,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": -0.6615291721669853,
+      "ic_t": 1.5391712279742082,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 1.901020605237226,
+      "ic_t": 2.561616825922179,
+      "days": 366
+     },
+     "2025": {
+      "ls_sharpe": 0.47085192895654177,
+      "ic_t": -0.10523957070022492,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": -0.9011843704485841,
+      "ic_t": -2.3465851141054084,
+      "days": 334
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.47349412697948545,
+     "amihud": 0.2587682670919921,
+     "low_vol": 0.2587009829476372,
+     "max_effect": 0.1749404503441291,
+     "idio_vol": 0.16921677096781956,
+     "size": 0.2736258348578295
+    }
+   }
+  }
+ },
+ "ribbons": {
+  "NADDU_active_addresses_as_written": {
+   "id": "NADDU_active_addresses_as_written",
+   "kind": "timing",
+   "design_sharpe": -0.1085,
+   "holdout_sharpe": 0.4941,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.5357,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": -0.108513671815095,
+     "holdout_sharpe": 0.49414008240313745
+    },
+    "30bps": {
+     "design_sharpe": -0.18349510705760827,
+     "holdout_sharpe": 0.3742866162894714
+    },
+    "weekly_15bps": {
+     "design_sharpe": -0.053320686295832885,
+     "holdout_sharpe": 0.13137006175522573
+    },
+    "weekly_30bps": {
+     "design_sharpe": -0.08489376702262956,
+     "holdout_sharpe": 0.09105182753149564
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": -0.7659529285059787,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": -0.2977200825772274,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 2.0235711189421153,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 0.8494080447960571,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": -0.5486744089801635,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": -0.26623545730840004,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.8203891498561298,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.5750491094438165,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.979828444888681,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.5853034329318489,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": -0.5522337142023244,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": -0.1293696334841035,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 1.0101959573963735,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.10492597350717135,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": 0.4956560163252293,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": 0.11781964335742537,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": 0.28475769398099243,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": 0.03784424302053329,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "NADDU_active_addresses_reversed": {
+   "id": "NADDU_active_addresses_reversed",
+   "kind": "timing",
+   "design_sharpe": 0.5611,
+   "holdout_sharpe": -0.553,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.4066,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.5610786805839789,
+     "holdout_sharpe": -0.5529617022841344
+    },
+    "30bps": {
+     "design_sharpe": 0.4911495526084767,
+     "holdout_sharpe": -0.6610915560893117
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.748746078834543,
+     "holdout_sharpe": -0.20189273012630732
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.716546205308434,
+     "holdout_sharpe": -0.25698600156886664
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 0.6599631444028977,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": 0.17561437449370965,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 0.5977072391323833,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 0.16092016379617996,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.4357452554338853,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.09550955348675884,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -0.7662044617120871,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.3365465612401365,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.509493631635631,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.6285726585467818,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 3.68313470139751,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.3242704971224969,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 1.3393650251985252,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.2638075670381728,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": -1.0639449864023838,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": -0.2434205523755788,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -1.4237805025521109,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.40053752784498536,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "TRFEE_fees_btc_as_written": {
+   "id": "TRFEE_fees_btc_as_written",
+   "kind": "timing",
+   "design_sharpe": 0.5658,
+   "holdout_sharpe": -0.6025,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.6433,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.5658075478873441,
+     "holdout_sharpe": -0.6024772168574797
+    },
+    "30bps": {
+     "design_sharpe": 0.5317547628483429,
+     "holdout_sharpe": -0.6526528108221408
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.4824530403663111,
+     "holdout_sharpe": -0.4957551744985126
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.45331418546513064,
+     "holdout_sharpe": -0.5306136585328258
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": -0.9846342409015777,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": -0.40693397498124734,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 3.5969800500034723,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 2.302608289639952,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.28531091892551425,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.0191290892366503,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.4551213241375816,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.452818657436976,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 2.1935216155570454,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.6954672235692084,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 1.6999375335508815,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.18066446681135367,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": -0.32579553164404546,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": -0.1034818177049982,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": -0.6771069197916664,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": -0.26354829807913055,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -0.729189675720095,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.20958018753408847,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "TRFEE_fees_btc_reversed": {
+   "id": "TRFEE_fees_btc_reversed",
+   "kind": "timing",
+   "design_sharpe": 0.1575,
+   "holdout_sharpe": 0.6018,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.3307,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.1575125686702696,
+     "holdout_sharpe": 0.6017683615178644
+    },
+    "30bps": {
+     "design_sharpe": 0.1280228595394175,
+     "holdout_sharpe": 0.5384490431943776
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.5227162554276497,
+     "holdout_sharpe": 0.8619731845230484
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.49658170416129066,
+     "holdout_sharpe": 0.8064182658178012
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 0.7856787437538418,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": 0.19788707636478228,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": -0.31704549945853366,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": -0.30327358384910275,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.4181790601299758,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.08711843050483091,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.029191830526491,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.44247661725961096,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.5902456786274979,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.6357280080180047,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 0.26690408616859296,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.017321461838164246,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 2.8271270707058527,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.4814150504779525,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": 0.68409878917009,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": 0.12080672002862206,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -0.4696034603949606,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.1786417572892433,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "TRFUS_fees_usd_as_written": {
+   "id": "TRFUS_fees_usd_as_written",
+   "kind": "timing",
+   "design_sharpe": 0.6822,
+   "holdout_sharpe": -0.1499,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.6455,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.6821825606618737,
+     "holdout_sharpe": -0.14989662276569973
+    },
+    "30bps": {
+     "design_sharpe": 0.6487898405433903,
+     "holdout_sharpe": -0.21906595147265742
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.6569934822437999,
+     "holdout_sharpe": -0.20221592947993694
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.6269939873345033,
+     "holdout_sharpe": -0.24162799357207015
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": -1.0601812421858157,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": -0.41972946649627,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 3.367839499680724,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 1.9685502827082546,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.6226477368750087,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.2041858672811813,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -0.5507084139129119,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.2756772647865256,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 2.142334748375493,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.659305959351254,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 1.132658457184201,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.13060128740293722,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 0.8714954492871464,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.14005120025979445,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": -0.5172124996751679,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": -0.23463581452208027,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -0.3615196950828171,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.1286552325802986,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "TRFUS_fees_usd_reversed": {
+   "id": "TRFUS_fees_usd_reversed",
+   "kind": "timing",
+   "design_sharpe": 0.0234,
+   "holdout_sharpe": 0.412,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.3284,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.023374203674812525,
+     "holdout_sharpe": 0.4119681848379514
+    },
+    "30bps": {
+     "design_sharpe": -0.007516808486021918,
+     "holdout_sharpe": 0.3229202970026364
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.14029311246561701,
+     "holdout_sharpe": 0.4492699554588187
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.11225177254775574,
+     "holdout_sharpe": 0.3943256554489917
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 0.751005409384808,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": 0.18391279327616475,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": -0.005411359423324295,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": -0.17704405878538285,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": -0.2027303155230624,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": -0.17028844297995047,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.9603995816274566,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.5753847794803998,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.3276593956227658,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.5143524012632328,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 1.2939510614167264,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.22600527002771195,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 1.3988624992390273,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.2238305663195724,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": 1.0853008039539793,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": 0.19068387201278936,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -0.48646528436155156,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.1764609205982898,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "HRATE_hash_rate_as_written": {
+   "id": "HRATE_hash_rate_as_written",
+   "kind": "timing",
+   "design_sharpe": 0.276,
+   "holdout_sharpe": 0.701,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.316,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.27600632508871736,
+     "holdout_sharpe": 0.7010318546929051
+    },
+    "30bps": {
+     "design_sharpe": 0.24778723733208816,
+     "holdout_sharpe": 0.6190449902635959
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.4929108502052621,
+     "holdout_sharpe": 0.7665832130593772
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.4720008928746172,
+     "holdout_sharpe": 0.7273103567650013
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": -0.027833956972731704,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": -0.0195789545634075,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 1.6537711978625496,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 0.63694858568741,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.2292465874246814,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.01032036716523083,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.0599944036114164,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.3180493707081717,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.5462622192771645,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.17326021287529378,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": -0.44787549777182273,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": -0.04979700961675949,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 0.6265418511957889,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.05206109875809651,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": 1.3242429741772317,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": 0.2237755455450399,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": 0.4159991156285574,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": 0.0750891098776121,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "HRATE_hash_rate_reversed": {
+   "id": "HRATE_hash_rate_reversed",
+   "kind": "timing",
+   "design_sharpe": 1.183,
+   "holdout_sharpe": -0.5877,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.5663,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 1.1830332483220478,
+     "holdout_sharpe": -0.5876978775958858
+    },
+    "30bps": {
+     "design_sharpe": 1.1571283007049984,
+     "holdout_sharpe": -0.640580608111897
+    },
+    "weekly_15bps": {
+     "design_sharpe": 1.2349931334049689,
+     "holdout_sharpe": -0.509469302284935
+    },
+    "weekly_30bps": {
+     "design_sharpe": 1.2151366675467015,
+     "holdout_sharpe": -0.5390441600304603
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 1.1223542267801487,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": 0.28883437406777995,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 3.502884386595247,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 2.2055188909229493,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 0.5230447262509974,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.13855035740576946,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -0.6400402103545115,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.2229347250196375,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.7076793950833187,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.6895656339883519,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": -2.1500731870141085,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": -0.007673065538891697,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 1.5357810674785122,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.3255562148779992,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": -0.8545934399225706,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": -0.3135940827014478,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -1.9826389481718614,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.4215996254489755,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "NTRAN_transactions_as_written": {
+   "id": "NTRAN_transactions_as_written",
+   "kind": "timing",
+   "design_sharpe": 0.9699,
+   "holdout_sharpe": -0.9283,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.4462,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.9699373782404483,
+     "holdout_sharpe": -0.9283192579730758
+    },
+    "30bps": {
+     "design_sharpe": 0.8928553208466123,
+     "holdout_sharpe": -1.0065309476462836
+    },
+    "weekly_15bps": {
+     "design_sharpe": 1.0547917655545673,
+     "holdout_sharpe": -0.8168896677449985
+    },
+    "weekly_30bps": {
+     "design_sharpe": 1.0261173791075933,
+     "holdout_sharpe": -0.8648136486412022
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 1.0450440062654605,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": 0.4737083358901746,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 1.9348518602298201,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 1.0082992360700325,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 1.3110801930945297,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.40947236386654295,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -1.7833088682723295,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.5224066566768186,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 2.825418383588597,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.6594173318251344,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": 3.33355152162144,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": 0.40214444452101206,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 0.49330532384581266,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.05819359842470879,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": -0.352723459437276,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": -0.12640777191605124,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": -2.6704021258368367,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": -0.4889735590691926,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  },
+  "NTRAN_transactions_reversed": {
+   "id": "NTRAN_transactions_reversed",
+   "kind": "timing",
+   "design_sharpe": 0.2592,
+   "holdout_sharpe": 0.7986,
+   "design_btc_sharpe": 1.1048,
+   "holdout_btc_sharpe": 0.1752,
+   "time_in_market": 0.5368,
+   "verdict": "No edge",
+   "robustness": {
+    "15bps": {
+     "design_sharpe": 0.2592091298180996,
+     "holdout_sharpe": 0.7985793383206716
+    },
+    "30bps": {
+     "design_sharpe": 0.19471083847732676,
+     "holdout_sharpe": 0.7292233895701411
+    },
+    "weekly_15bps": {
+     "design_sharpe": 0.19255867336344873,
+     "holdout_sharpe": 0.9298649344032907
+    },
+    "weekly_30bps": {
+     "design_sharpe": 0.16696308609690688,
+     "holdout_sharpe": 0.8875178537544641
+    },
+    "by_period": {
+     "2019": {
+      "rule_sharpe": 0.14955967922147342,
+      "btc_sharpe": 1.2725926680271509,
+      "rule_return": -0.009682517567699842,
+      "btc_return": 0.8963878076657681
+     },
+     "2020": {
+      "rule_sharpe": 0.529014056551903,
+      "btc_sharpe": 2.270096527057186,
+      "rule_return": 0.11788023567219502,
+      "btc_return": 3.073364949971175
+     },
+     "2021": {
+      "rule_sharpe": 1.0543769035459225,
+      "btc_sharpe": 1.0036060584001456,
+      "rule_return": 0.4300142465107599,
+      "btc_return": 0.6269996716861522
+     },
+     "2022": {
+      "rule_sharpe": -0.9597428516609485,
+      "btc_sharpe": -1.3339091310021258,
+      "rule_return": -0.4251852450939153,
+      "btc_return": -0.6518057987140282
+     },
+     "2023": {
+      "rule_sharpe": 1.5964073681903446,
+      "btc_sharpe": 2.4296289724882625,
+      "rule_return": 0.4654017153937365,
+      "btc_return": 1.658735914062618
+     },
+     "2024H1": {
+      "rule_sharpe": -0.8952020858541063,
+      "btc_sharpe": 1.57244291351923,
+      "rule_return": -0.18249613155592406,
+      "btc_return": 0.4237354160465641
+     },
+     "2024H2": {
+      "rule_sharpe": 1.7279467816970864,
+      "btc_sharpe": 1.8248555971208824,
+      "rule_return": 0.3404383346041716,
+      "btc_return": 0.5038442772407454
+     },
+     "2025": {
+      "rule_sharpe": 0.3004246540365791,
+      "btc_sharpe": 0.05728177788682764,
+      "rule_return": 0.04630581950138491,
+      "btc_return": -0.06081658883926323
+     },
+     "2026": {
+      "rule_sharpe": 0.7351929533953422,
+      "btc_sharpe": -0.7525346638753362,
+      "rule_return": 0.188197513102619,
+      "btc_return": -0.328980142063669
+     }
+    }
+   }
+  }
+ }
+}
