@@ -1,0 +1,455 @@
+{
+ "settings": {
+  "seq": 60,
+  "horizon": 7,
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "epochs": 8,
+  "first_test_year": 2020
+ },
+ "rows": {
+  "gated": {
+   "score": {
+    "id": "neural_gated",
+    "kind": "cross-sectional",
+    "direction": "as built",
+    "rebalance": "weekly",
+    "coverage": 0.672,
+    "design_days": 1638,
+    "design_ic": 0.1005,
+    "design_ic_t": 14.9281,
+    "design_ls_sharpe": 1.3191,
+    "design_ls_ann": 0.3558,
+    "design_ls_turnover": 37.5131,
+    "design_lo_sharpe": 1.1336,
+    "design_lo_ann": 0.9075,
+    "design_funding_ann": 0.0574,
+    "holdout_days": 883,
+    "holdout_ic": 0.0752,
+    "holdout_ic_t": 7.4697,
+    "holdout_ls_sharpe": 1.2687,
+    "holdout_ls_ann": 0.3163,
+    "holdout_ls_turnover": 40.2002,
+    "holdout_lo_sharpe": -0.1462,
+    "holdout_lo_ann": -0.0951,
+    "holdout_funding_ann": -0.0122,
+    "verdict": "Edge (long/short)"
+   },
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 1.3190762583883848,
+     "holdout_ls_sharpe": 1.2687249152548898,
+     "holdout_lo_sharpe": -0.1462046948605396
+    },
+    "30bps": {
+     "design_ls_sharpe": 1.108464830009247,
+     "holdout_ls_sharpe": 1.0266244668570157,
+     "holdout_lo_sharpe": -0.24426795399549628
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 1.3190762583883848,
+     "holdout_ls_sharpe": 1.2687249152548898,
+     "holdout_lo_sharpe": -0.1462046948605396
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 1.108464830009247,
+     "holdout_ls_sharpe": 1.0266244668570157,
+     "holdout_lo_sharpe": -0.24426795399549628
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": NaN,
+      "ic_t": NaN,
+      "days": 0
+     },
+     "2020": {
+      "ls_sharpe": 2.241902080689679,
+      "ic_t": 6.036349021165238,
+      "days": 361
+     },
+     "2021": {
+      "ls_sharpe": -0.3107902365876997,
+      "ic_t": 6.393888629721724,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 2.356108180422541,
+      "ic_t": 9.654147199097935,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": 0.5449530508832631,
+      "ic_t": 6.453877149880771,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 2.2617093179582586,
+      "ic_t": 5.499972302818014,
+      "days": 366
+     },
+     "2025": {
+      "ls_sharpe": 2.340739440105088,
+      "ic_t": 5.368184639019298,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": 0.19957317907278346,
+      "ic_t": 4.753381818424263,
+      "days": 334
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.41350210312975416,
+     "amihud": 0.41340303725070066,
+     "low_vol": 0.6092536716146505,
+     "max_effect": 0.4971443709352373,
+     "idio_vol": 0.4699480957974389,
+     "size": 0.16761799056974985
+    }
+   },
+   "live_since_found": {
+    "found": "2026-12-23",
+    "days": 0,
+    "ls_return": null,
+    "ls_sharpe": null
+   }
+  },
+  "gated_over_sd": {
+   "score": {
+    "id": "neural_gated_over_sd",
+    "kind": "cross-sectional",
+    "direction": "as built",
+    "rebalance": "weekly",
+    "coverage": 0.672,
+    "design_days": 1638,
+    "design_ic": 0.1008,
+    "design_ic_t": 14.9243,
+    "design_ls_sharpe": 1.3135,
+    "design_ls_ann": 0.3528,
+    "design_ls_turnover": 37.4342,
+    "design_lo_sharpe": 1.161,
+    "design_lo_ann": 0.9256,
+    "design_funding_ann": 0.0585,
+    "holdout_days": 883,
+    "holdout_ic": 0.0753,
+    "holdout_ic_t": 7.5715,
+    "holdout_ls_sharpe": 1.2607,
+    "holdout_ls_ann": 0.3099,
+    "holdout_ls_turnover": 40.3362,
+    "holdout_lo_sharpe": -0.223,
+    "holdout_lo_ann": -0.1479,
+    "holdout_funding_ann": -0.0125,
+    "verdict": "Edge (long/short)"
+   },
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 1.3135465226888408,
+     "holdout_ls_sharpe": 1.2606741390938774,
+     "holdout_lo_sharpe": -0.22297481742840122
+    },
+    "30bps": {
+     "design_ls_sharpe": 1.1024741892412566,
+     "holdout_ls_sharpe": 1.0141681768051278,
+     "holdout_lo_sharpe": -0.3219897998206011
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 1.3135465226888408,
+     "holdout_ls_sharpe": 1.2606741390938774,
+     "holdout_lo_sharpe": -0.22297481742840122
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 1.1024741892412566,
+     "holdout_ls_sharpe": 1.0141681768051278,
+     "holdout_lo_sharpe": -0.3219897998206011
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": NaN,
+      "ic_t": NaN,
+      "days": 0
+     },
+     "2020": {
+      "ls_sharpe": 2.108147871021819,
+      "ic_t": 5.838512651453231,
+      "days": 361
+     },
+     "2021": {
+      "ls_sharpe": -0.13832814903316132,
+      "ic_t": 6.500090364203827,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 2.2814369353248805,
+      "ic_t": 9.633860122672848,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": 0.5872363417674774,
+      "ic_t": 6.571436008589723,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 2.2111375456301037,
+      "ic_t": 5.695515499649472,
+      "days": 366
+     },
+     "2025": {
+      "ls_sharpe": 2.3141946912593685,
+      "ic_t": 5.393037669933949,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": 0.1761251557478825,
+      "ic_t": 4.674591121009346,
+      "days": 334
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.41014206942317133,
+     "amihud": 0.4161697521016685,
+     "low_vol": 0.6099565092213562,
+     "max_effect": 0.500916501490928,
+     "idio_vol": 0.4737451849424832,
+     "size": 0.1700821815863487
+    }
+   },
+   "live_since_found": {
+    "found": "2026-12-23",
+    "days": 0,
+    "ls_return": null,
+    "ls_sharpe": null
+   }
+  },
+  "path_only": {
+   "score": {
+    "id": "neural_path_only",
+    "kind": "cross-sectional",
+    "direction": "as built",
+    "rebalance": "weekly",
+    "coverage": 0.672,
+    "design_days": 1638,
+    "design_ic": 0.0934,
+    "design_ic_t": 14.6575,
+    "design_ls_sharpe": 1.2041,
+    "design_ls_ann": 0.3247,
+    "design_ls_turnover": 42.9868,
+    "design_lo_sharpe": 0.9096,
+    "design_lo_ann": 0.785,
+    "design_funding_ann": 0.0559,
+    "holdout_days": 883,
+    "holdout_ic": 0.0607,
+    "holdout_ic_t": 6.2613,
+    "holdout_ls_sharpe": 1.0835,
+    "holdout_ls_ann": 0.2493,
+    "holdout_ls_turnover": 46.388,
+    "holdout_lo_sharpe": -0.2561,
+    "holdout_lo_ann": -0.1792,
+    "holdout_funding_ann": -0.0088,
+    "verdict": "Edge (long/short)"
+   },
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 1.2041226402162308,
+     "holdout_ls_sharpe": 1.08347686555166,
+     "holdout_lo_sharpe": -0.2561163056101047
+    },
+    "30bps": {
+     "design_ls_sharpe": 0.9630406884696916,
+     "holdout_ls_sharpe": 0.78056865556481,
+     "holdout_lo_sharpe": -0.36499924636981507
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 1.2041226402162308,
+     "holdout_ls_sharpe": 1.08347686555166,
+     "holdout_lo_sharpe": -0.2561163056101047
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 0.9630406884696916,
+     "holdout_ls_sharpe": 0.78056865556481,
+     "holdout_lo_sharpe": -0.36499924636981507
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": NaN,
+      "ic_t": NaN,
+      "days": 0
+     },
+     "2020": {
+      "ls_sharpe": 1.650140450471047,
+      "ic_t": 6.053090646495435,
+      "days": 361
+     },
+     "2021": {
+      "ls_sharpe": -0.1807387400827675,
+      "ic_t": 6.0430591679640475,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 1.6891326209067088,
+      "ic_t": 8.739316418569675,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": 1.0521426591528589,
+      "ic_t": 7.177624465086225,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 2.3894925167664107,
+      "ic_t": 5.35876811843597,
+      "days": 366
+     },
+     "2025": {
+      "ls_sharpe": 2.132469209710438,
+      "ic_t": 4.251465530228122,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": 0.05006186712178906,
+      "ic_t": 3.90464348776136,
+      "days": 334
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.29331721296025254,
+     "amihud": 0.34998892537253207,
+     "low_vol": 0.49519615989699817,
+     "max_effect": 0.4333328412784269,
+     "idio_vol": 0.4181238895225526,
+     "size": 0.12526819559648267
+    }
+   },
+   "live_since_found": {
+    "found": "2026-12-23",
+    "days": 0,
+    "ls_return": null,
+    "ls_sharpe": null
+   }
+  },
+  "ridge": {
+   "score": {
+    "id": "neural_ridge",
+    "kind": "cross-sectional",
+    "direction": "as built",
+    "rebalance": "weekly",
+    "coverage": 0.672,
+    "design_days": 1638,
+    "design_ic": 0.0886,
+    "design_ic_t": 13.2318,
+    "design_ls_sharpe": 0.8126,
+    "design_ls_ann": 0.2286,
+    "design_ls_turnover": 40.9278,
+    "design_lo_sharpe": 0.8012,
+    "design_lo_ann": 0.726,
+    "design_funding_ann": 0.0596,
+    "holdout_days": 883,
+    "holdout_ic": 0.0823,
+    "holdout_ic_t": 7.8867,
+    "holdout_ls_sharpe": 0.8864,
+    "holdout_ls_ann": 0.2356,
+    "holdout_ls_turnover": 32.3011,
+    "holdout_lo_sharpe": 0.0597,
+    "holdout_lo_ann": 0.0316,
+    "holdout_funding_ann": -0.0169,
+    "verdict": "Predicts, costs eat it"
+   },
+   "robustness": {
+    "chosen": {
+     "sign": 1,
+     "every": 7
+    },
+    "15bps": {
+     "design_ls_sharpe": 0.8125607586816995,
+     "holdout_ls_sharpe": 0.886402718925115,
+     "holdout_lo_sharpe": 0.05968387280693174
+    },
+    "30bps": {
+     "design_ls_sharpe": 0.5928421824639165,
+     "holdout_ls_sharpe": 0.7036293268241488,
+     "holdout_lo_sharpe": -0.02395899696407102
+    },
+    "weekly_15bps": {
+     "design_ls_sharpe": 0.8125607586816995,
+     "holdout_ls_sharpe": 0.886402718925115,
+     "holdout_lo_sharpe": 0.05968387280693174
+    },
+    "weekly_30bps": {
+     "design_ls_sharpe": 0.5928421824639165,
+     "holdout_ls_sharpe": 0.7036293268241488,
+     "holdout_lo_sharpe": -0.02395899696407102
+    },
+    "by_year": {
+     "2019": {
+      "ls_sharpe": NaN,
+      "ic_t": NaN,
+      "days": 0
+     },
+     "2020": {
+      "ls_sharpe": 0.5180661433682632,
+      "ic_t": 4.488926178670749,
+      "days": 361
+     },
+     "2021": {
+      "ls_sharpe": 0.9877260759818565,
+      "ic_t": 6.1301359558888615,
+      "days": 365
+     },
+     "2022": {
+      "ls_sharpe": 0.6445893548542276,
+      "ic_t": 8.956978864696703,
+      "days": 365
+     },
+     "2023": {
+      "ls_sharpe": 0.24311446607119253,
+      "ic_t": 5.96605749796594,
+      "days": 365
+     },
+     "2024": {
+      "ls_sharpe": 0.7812052346213599,
+      "ic_t": 4.885950242181621,
+      "days": 366
+     },
+     "2025": {
+      "ls_sharpe": 1.7244507868289802,
+      "ic_t": 5.58517319965115,
+      "days": 365
+     },
+     "2026": {
+      "ls_sharpe": 0.7996846852613418,
+      "ic_t": 5.408004595710524,
+      "days": 334
+     }
+    },
+    "corr_with": {
+     "min_effect": 0.5114362868543881,
+     "amihud": 0.31080946133886467,
+     "low_vol": 0.5049301110128319,
+     "max_effect": 0.4143888291590537,
+     "idio_vol": 0.3536430745745876,
+     "size": 0.12342331589311095
+    }
+   },
+   "live_since_found": {
+    "found": "2026-12-23",
+    "days": 0,
+    "ls_return": null,
+    "ls_sharpe": null
+   }
+  }
+ }
+}

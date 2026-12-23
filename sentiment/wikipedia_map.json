@@ -1,0 +1,462 @@
+{
+ "mapped": {
+  "BTCUSDT": {
+   "article": "Bitcoin",
+   "description": "Decentralized digital cryptocurrency",
+   "titles_summed": 48
+  },
+  "ETHUSDT": {
+   "article": "Ethereum",
+   "description": "Open-source blockchain computing platform",
+   "titles_summed": 41
+  },
+  "XRPUSDT": {
+   "article": "XRP Ledger",
+   "description": "Cryptocurrency platform",
+   "titles_summed": 21
+  },
+  "BNBUSDT": {
+   "article": "Binance",
+   "description": "International cryptocurrency exchange",
+   "titles_summed": 14
+  },
+  "ADAUSDT": {
+   "article": "Cardano (blockchain platform)",
+   "description": "Public blockchain platform",
+   "titles_summed": 5
+  },
+  "LINKUSDT": {
+   "article": "Chainlink (blockchain oracle)",
+   "description": "Cryptocurrency and Ethereum token",
+   "titles_summed": 4
+  },
+  "TRXUSDT": {
+   "article": "Tron (blockchain)",
+   "description": "Blockchain computing platform",
+   "titles_summed": 4
+  },
+  "LTCUSDT": {
+   "article": "Litecoin",
+   "description": "Cryptocurrency",
+   "titles_summed": 10
+  },
+  "DOGEUSDT": {
+   "article": "Dogecoin",
+   "description": "Cryptocurrency",
+   "titles_summed": 10
+  },
+  "SOLUSDT": {
+   "article": "Solana (blockchain platform)",
+   "description": "",
+   "titles_summed": 2
+  },
+  "AVAXUSDT": {
+   "article": "Avalanche (blockchain platform)",
+   "description": "Blockchain platform",
+   "titles_summed": 6
+  },
+  "MATICUSDT": {
+   "article": "Polygon (blockchain)",
+   "description": "Blockchain and cryptocurrency",
+   "titles_summed": 5
+  },
+  "POLUSDT": {
+   "article": "Polygon (blockchain)",
+   "description": "Blockchain and cryptocurrency",
+   "titles_summed": 5
+  },
+  "NEARUSDT": {
+   "article": "NEAR (blockchain platform)",
+   "description": "Public blockchain platform",
+   "titles_summed": 3
+  },
+  "SHIBUSDT": {
+   "article": "Shiba Inu (cryptocurrency)",
+   "description": "Decentralized cryptocurrency",
+   "titles_summed": 6
+  },
+  "DOTUSDT": {
+   "article": "Polkadot (blockchain platform)",
+   "description": "Cryptocurrency",
+   "titles_summed": 6
+  },
+  "ETCUSDT": {
+   "article": "Ethereum Classic",
+   "description": "Blockchain computing platform",
+   "titles_summed": 1
+  },
+  "XLMUSDT": {
+   "article": "Stellar (payment network)",
+   "description": "Cryptocurrency",
+   "titles_summed": 5
+  },
+  "FILUSDT": {
+   "article": "Filecoin",
+   "description": "Open-source, public cryptocurrency",
+   "titles_summed": 2
+  },
+  "EOSUSDT": {
+   "article": "EOS.IO",
+   "description": "Blockchain protocol",
+   "titles_summed": 6
+  },
+  "BCHUSDT": {
+   "article": "Bitcoin Cash",
+   "description": "Cryptocurrency that is a fork of bitcoin",
+   "titles_summed": 4
+  },
+  "BCHABCUSDT": {
+   "article": "Bitcoin Cash",
+   "description": "Cryptocurrency that is a fork of bitcoin",
+   "titles_summed": 4
+  },
+  "BCHSVUSDT": {
+   "article": "Bitcoin Satoshi Vision",
+   "description": "Hard cryptocurrency fork of Bitcoin Cash",
+   "titles_summed": 2
+  },
+  "ZECUSDT": {
+   "article": "Zcash",
+   "description": "Cryptocurrency aimed at privacy",
+   "titles_summed": 6
+  },
+  "WLDUSDT": {
+   "article": "World (blockchain)",
+   "description": "Cryptocurrency project",
+   "titles_summed": 14
+  },
+  "UNIUSDT": {
+   "article": "Uniswap",
+   "description": "Decentralized cryptocurrency exchange",
+   "titles_summed": 4
+  },
+  "AAVEUSDT": {
+   "article": "Aave",
+   "description": "Decentralized finance protocol",
+   "titles_summed": 1
+  },
+  "NEOUSDT": {
+   "article": "NEO (blockchain)",
+   "description": "Cryptocurrency",
+   "titles_summed": 4
+  },
+  "OPUSDT": {
+   "article": "Ethereum",
+   "description": "Open-source blockchain computing platform",
+   "titles_summed": 41
+  },
+  "DASHUSDT": {
+   "article": "Dash (cryptocurrency)",
+   "description": "Cryptocurrency",
+   "titles_summed": 9
+  },
+  "HBARUSDT": {
+   "article": "Hedera (distributed ledger)",
+   "description": "Distributed ledger technology",
+   "titles_summed": 4
+  },
+  "XMRUSDT": {
+   "article": "Monero",
+   "description": "Privacy-focused cryptocurrency",
+   "titles_summed": 10
+  },
+  "LUNAUSDT": {
+   "article": "Terra (blockchain)",
+   "description": "Blockchain protocol and payment platform",
+   "titles_summed": 8
+  },
+  "ALGOUSDT": {
+   "article": "Algorand",
+   "description": "Blockchain platform",
+   "titles_summed": 3
+  },
+  "IOTAUSDT": {
+   "article": "IOTA (technology)",
+   "description": "Open-source distributed ledger and cryptocurrency",
+   "titles_summed": 2
+  },
+  "XTZUSDT": {
+   "article": "Tezos",
+   "description": "Decentralized open-source blockchain",
+   "titles_summed": 2
+  },
+  "CHZUSDT": {
+   "article": "Chiliz",
+   "description": "Blockchain platform",
+   "titles_summed": 1
+  },
+  "TRUMPUSDT": {
+   "article": "$Trump",
+   "description": "Cryptocurrency launched by Donald Trump",
+   "titles_summed": 18
+  },
+  "AXSUSDT": {
+   "article": "Axie Infinity",
+   "description": "2018 non-fungible token online game",
+   "titles_summed": 4
+  },
+  "INJUSDT": {
+   "article": "Injective (blockchain)",
+   "description": "Cryptocurrency",
+   "titles_summed": 3
+  },
+  "MANAUSDT": {
+   "article": "Decentraland",
+   "description": "3D virtual world with cryptocurrency elements",
+   "titles_summed": 2
+  },
+  "CAKEUSDT": {
+   "article": "PancakeSwap",
+   "description": "Decentralized cryptocurrency exchange",
+   "titles_summed": 1
+  },
+  "TONUSDT": {
+   "article": "TON (blockchain)",
+   "description": "Public decentralised layer-1 blockchain platform",
+   "titles_summed": 7
+  },
+  "NANOUSDT": {
+   "article": "Nano (cryptocurrency)",
+   "description": "Cryptocurrency",
+   "titles_summed": 3
+  },
+  "XVGUSDT": {
+   "article": "Verge (cryptocurrency)",
+   "description": "Cryptocurrency",
+   "titles_summed": 1
+  },
+  "GRTUSDT": {
+   "article": "The Graph",
+   "description": "Cryptocurrency",
+   "titles_summed": 2
+  },
+  "WLFIUSDT": {
+   "article": "World Liberty Financial",
+   "description": "Decentralized finance protocol",
+   "titles_summed": 5
+  },
+  "PENGUUSDT": {
+   "article": "Pudgy Penguins",
+   "description": "Art-based cryptocurrency",
+   "titles_summed": 1
+  },
+  "PUMPUSDT": {
+   "article": "Pump.fun",
+   "description": "Solana token creation platform",
+   "titles_summed": 2
+  },
+  "ARUSDT": {
+   "article": "Odysee",
+   "description": "Decentralized video hosting platform",
+   "titles_summed": 5
+  },
+  "PYTHUSDT": {
+   "article": "Pyth Network",
+   "description": "Decentralized financial data oracle network",
+   "titles_summed": 2
+  },
+  "FIROUSDT": {
+   "article": "Firo (cryptocurrency)",
+   "description": "Cryptocurrency",
+   "titles_summed": 3
+  }
+ },
+ "rejected": {
+  "ATOMUSDT": {
+   "Cosmos_(blockchain)": null,
+   "Cosmos_Network": null
+  },
+  "SUIUSDT": {
+   "Sui_(blockchain)": null
+  },
+  "VETUSDT": {
+   "VeChain": null
+  },
+  "FTMUSDT": {
+   "Fantom_(blockchain)": null
+  },
+  "FETUSDT": {
+   "Fetch.ai": null
+  },
+  "ARBUSDT": {
+   "Arbitrum": null
+  },
+  "ENAUSDT": {
+   "Ethena": null
+  },
+  "RUNEUSDT": {
+   "THORChain": null
+  },
+  "ONTUSDT": {
+   "Ontology_(blockchain)": null
+  },
+  "QTUMUSDT": {
+   "Qtum": null
+  },
+  "GALAUSDT": {
+   "Gala_Games": null
+  },
+  "TAOUSDT": {
+   "Bittensor": null
+  },
+  "WAVESUSDT": {
+   "Waves_(blockchain)": null,
+   "Waves_Platform": null
+  },
+  "SANDUSDT": {
+   "The_Sandbox": [
+    "Sandbox (disambiguation)",
+    "Topics referred to by the same term"
+   ]
+  },
+  "APTUSDT": {
+   "Aptos_(blockchain)": null
+  },
+  "BATUSDT": {
+   "Basic_Attention_Token": [
+    "Brave (web browser)",
+    "Chromium-based open-source web browser"
+   ]
+  },
+  "THETAUSDT": {
+   "Theta_Network": null
+  },
+  "ICXUSDT": {
+   "ICON_(blockchain)": null
+  },
+  "CRVUSDT": {
+   "Curve_Finance": null
+  },
+  "ZILUSDT": {
+   "Zilliqa": null
+  },
+  "APEUSDT": {
+   "ApeCoin": null
+  },
+  "ICPUSDT": {
+   "Internet_Computer": null
+  },
+  "OMGUSDT": {
+   "OMG_Network": null
+  },
+  "DYDXUSDT": {
+   "DYdX": null
+  },
+  "LDOUSDT": {
+   "Lido_Finance": null
+  },
+  "SUSHIUSDT": {
+   "SushiSwap": null
+  },
+  "STXUSDT": {
+   "Stacks_(blockchain)": null
+  },
+  "EGLDUSDT": {
+   "MultiversX": null
+  },
+  "ERDUSDT": {
+   "MultiversX": null
+  },
+  "MKRUSDT": {
+   "MakerDAO": null
+  },
+  "COMPUSDT": {
+   "Compound_(finance)": null
+  },
+  "ENSUSDT": {
+   "Ethereum_Name_Service": null
+  },
+  "KSMUSDT": {
+   "Kusama": [
+    "Yayoi Kusama",
+    "Japanese artist (1929–2026)"
+   ]
+  },
+  "SNXUSDT": {
+   "Synthetix": null
+  },
+  "RNDRUSDT": {
+   "Render_Network": null
+  },
+  "RENDERUSDT": {
+   "Render_Network": null
+  },
+  "STRKUSDT": {
+   "Starknet": null
+  },
+  "CELOUSDT": {
+   "Celo_(blockchain)": null
+  },
+  "MINAUSDT": {
+   "Mina_Protocol": null
+  },
+  "ZENUSDT": {
+   "Horizen": [
+    "Horizon",
+    "Apparent curve that separates earth from sky"
+   ]
+  },
+  "FLOWUSDT": {
+   "Flow_(blockchain)": null
+  },
+  "RVNUSDT": {
+   "Ravencoin": null
+  },
+  "XEMUSDT": {
+   "NEM_(cryptocurrency)": null
+  },
+  "LSKUSDT": {
+   "Lisk": [
+    "Lisk",
+    "Surname list"
+   ]
+  },
+  "CKBUSDT": {
+   "Nervos_Network": null
+  },
+  "ZKUSDT": {
+   "ZKsync": null
+  },
+  "KLAYUSDT": {
+   "Klaytn": null
+  },
+  "LRCUSDT": {
+   "Loopring": null
+  },
+  "YFIUSDT": {
+   "Yearn_Finance": null
+  },
+  "STORJUSDT": {
+   "Storj": null
+  },
+  "BTTUSDT": {
+   "BitTorrent_Token": null
+  },
+  "SEIUSDT": {
+   "Sei_(blockchain)": null
+  },
+  "TIAUSDT": {
+   "Celestia_(blockchain)": null
+  },
+  "ORDIUSDT": {
+   "Ordinals_(Bitcoin)": null,
+   "Ordinals": [
+    "Ordinal",
+    "Topics referred to by the same term"
+   ]
+  },
+  "JASMYUSDT": {
+   "JasmyCoin": null
+  },
+  "ONDOUSDT": {
+   "Ondo_Finance": null
+  },
+  "EIGENUSDT": {
+   "EigenLayer": null
+  },
+  "PENDLEUSDT": {
+   "Pendle_Finance": null
+  }
+ },
+ "fetched": "2026-12-23"
+}
