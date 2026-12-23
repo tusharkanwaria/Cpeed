@@ -1,5 +1,5 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "strategies": {
   "trend_filter": {
    "positions": [
@@ -11,7 +11,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 436.55,
+     "price": 450.25,
      "value": 0.0,
      "pnl": 0.0
     },
@@ -23,7 +23,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 44725.905,
+     "price": 47227.905,
      "value": 0.0,
      "pnl": 0.0
     },
@@ -35,7 +35,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 1452.255,
+     "price": 1524.995,
      "value": 0.0,
      "pnl": 0.0
     },
@@ -47,7 +47,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 56.724999999999994,
+     "price": 58.535,
      "value": 0.0,
      "pnl": 0.0
     }
@@ -69,7 +69,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 44740.475000000006,
+     "price": 47227.905,
      "value": 0.0,
      "pnl": 0.0
     },
@@ -81,7 +81,7 @@
      "orders": 0,
      "halted": false,
      "halt_reason": "",
-     "price": 1452.565,
+     "price": 1524.955,
      "value": 0.0,
      "pnl": 0.0
     }
