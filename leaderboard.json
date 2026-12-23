@@ -4,7 +4,7 @@
   "noise_holdout_sharpe_p95": 1.0298058534422452,
   "edge_bar_holdout_sharpe": 1.0298058534422452,
   "versions_tried": 494,
-  "search_formulas_tried": 12882,
+  "search_formulas_tried": 12886,
   "generated_kept": 108,
   "luck_threshold_design_sharpe": 1.7683836003101256,
   "btc_sharpe": {

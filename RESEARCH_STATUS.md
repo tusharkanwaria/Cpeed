@@ -1,8 +1,8 @@
 # Research status, 2026-12-23
 
-**Paper catalogue:** 38,277 papers (27,185 from arXiv q-fin), 2,782 about crypto, 5,072 describing a strategy testable on daily prices. New in this run: 9, of which 1 testable.
+**Paper catalogue:** 38,292 papers (27,200 from arXiv q-fin), 2,783 about crypto, 5,073 describing a strategy testable on daily prices. New in this run: 15, of which 1 testable.
 
-**Leaderboard:** 252 strategies from papers and the alpha search, 494 versions tested; 12,882 generated formulas tried in total, 108 kept. Luck threshold (best design Sharpe of that many noise strategies): 1.77. BTC Sharpe: design 1.10, hold-out 0.18. Random formulas tested the same way reach a hold-out long/short Sharpe of 1.03 at the 95th percentile, so an edge needs at least 1.03.
+**Leaderboard:** 252 strategies from papers and the alpha search, 494 versions tested; 12,886 generated formulas tried in total, 108 kept. Luck threshold (best design Sharpe of that many noise strategies): 1.77. BTC Sharpe: design 1.10, hold-out 0.18. Random formulas tested the same way reach a hold-out long/short Sharpe of 1.03 at the 95th percentile, so an edge needs at least 1.03.
 
 ## Breakthroughs
 
@@ -30,4 +30,4 @@ None today.
 
 ## New testable papers
 
-- [Pairs Trading: A Change Point Perspective](https://arxiv.org/abs/2612.35567) (reversal, pairs_statarb)
+- [Point-in-Time Financial Signals from Satellite, Drone and Wearable Imagery: The EARTH Framework](https://arxiv.org/abs/2612.37019) (factor_model)

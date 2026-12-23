@@ -1,16 +1,16 @@
 {
  "date": "2026-12-23",
- "papers": 38277,
- "arxiv": 27185,
- "crypto": 2782,
- "testable": 5072,
+ "papers": 38292,
+ "arxiv": 27200,
+ "crypto": 2783,
+ "testable": 5073,
  "crypto_testable": 499,
- "new_this_run": 9,
+ "new_this_run": 15,
  "new_testable": 1,
  "families": [
   {
    "family": "machine_learning",
-   "papers": 4135,
+   "papers": 4136,
    "crypto": 430
   },
   {
@@ -20,7 +20,7 @@
   },
   {
    "family": "factor_model",
-   "papers": 1813,
+   "papers": 1814,
    "crypto": 100
   },
   {
@@ -30,17 +30,17 @@
   },
   {
    "family": "options_vol_surface",
-   "papers": 1250,
+   "papers": 1251,
    "crypto": 27
   },
   {
    "family": "order_book_hft",
-   "papers": 896,
-   "crypto": 103
+   "papers": 898,
+   "crypto": 104
   },
   {
    "family": "reversal",
-   "papers": 600,
+   "papers": 602,
    "crypto": 27
   },
   {
@@ -50,7 +50,7 @@
   },
   {
    "family": "carry_funding",
-   "papers": 357,
+   "papers": 358,
    "crypto": 48
   },
   {
@@ -70,7 +70,7 @@
   },
   {
    "family": "onchain",
-   "papers": 230,
+   "papers": 231,
    "crypto": 156
   },
   {
@@ -247,11 +247,11 @@
   },
   {
    "year": 2025,
-   "papers": 3080
+   "papers": 3079
   },
   {
    "year": 2026,
-   "papers": 4792
+   "papers": 4808
   }
  ]
 }
