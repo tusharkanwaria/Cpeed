@@ -1,0 +1,21 @@
+{
+ "news_abnormal": {
+  "id": "news_abnormal",
+  "verdict": "too few coins with data",
+  "coins_per_day_median": 0.0
+ },
+ "news_tone": {
+  "id": "news_tone",
+  "verdict": "too few coins with data",
+  "coins_per_day_median": 0.0
+ },
+ "stocktwits": {
+  "recorded": true,
+  "messages": 3145,
+  "first": "2026-12-09 12:39:49+00:00",
+  "last": "2026-12-23 11:22:55+00:00",
+  "days": 15,
+  "labelled_share": 0.622,
+  "bullish_share_of_labelled": 0.79
+ }
+}
