@@ -1,0 +1,15 @@
+build*/
+.build/
+*.journal
+*.journal.cfg
+*.rec
+/data/
+__pycache__/
+
+# trading state, journals, targets and credentials: never commit
+/trading/
+*.state
+*.state.tmp
+*.trades.csv
+trader.env
+*.env
